@@ -1,0 +1,25 @@
+# Architectural illustration sources
+
+Built-in ImageGen, 18 December 2026. All five PNG originals are retained in this directory. No BİRİZ product, project, measured dimensions or licensed technical geometry is represented. Owner approval of use is outstanding. Run `node scripts/media.mjs` to recreate the responsive WebP files in `public/media` and their manifest using Sharp. Family images are square crops of the contact sheet. No alteration to the recovered company logo or any legacy photograph was used in producing the illustrations.
+
+## Generation prompts
+
+**villa.png**
+
+Ultra-wide landscape 2.4:1 luxury architectural photograph. Extremely realistic cinematic architectural digest exterior photograph of a magnificent modernist two-storey villa on a wooded hillside in cool late blue hour with warm lit rooms. Dramatic sharp cantilever roof projecting into sky, striking horizontal lines of charcoal metal fascia, glowing warm natural wood soffit with tiny recessed lights, pale limestone walls, very large glass walls with slender black aluminium sliding door profiles showing beautiful luxurious warmly illuminated minimalist interiors, glass balcony, stone patio, subtle reflections of building in a narrow still infinity pool along bottom edge. Hero composition: the gorgeous glass corner of the villa is centered in RIGHT two thirds and extends off the right edge, close, fills height, dynamic three quarter low angle perspective. The left 38 percent is quiet atmospheric deep muted blue sky above dark wooded mountain ridge and silhouetted pine trees at left edge, naturally darker. Exquisite realistic editorial lighting, architectural accuracy, refined rich tones, crisp detail, realistic reflections. No text no graphics no people no watermark.
+
+**details.png**
+
+Create a precise contact sheet of FOUR distinct world class photoreal editorial architecture photographs arranged in an exact seamless 2x2 square grid, square overall aspect ratio. Four equal squares touch; no gutters or margins, no writing or letters, no watermark or logos, no people. Each square a careful close architectural detail study of black aluminium framing with delicate highlights, warm sunlight and cool shadows. Top LEFT: very close cropped premium dark anthracite hinged casement window partially opened inwards with beautiful black lever handle in focus and blurred leafy trees outside, pale stone wall. Top RIGHT: bold dynamic low angle looking straight up along a very modern glass office building corner curtain wall facade reflecting light pale blue sky and soft clouds black metal mullions strong diagonal lines. Bottom LEFT: minimalist contemporary luxury living room opens via enormous slim black-framed floor-to-ceiling sliding glass doors onto a seaside terrace, warm oak ceiling, sea horizon. Bottom RIGHT: elegant contemporary office interior, black aluminium framed glass office partitions separating a conference table and chairs from a passage, modern strip lighting on ceiling, muted warm wood. Refined premium architecture magazine photography, modern European style, realistic crisp high resolution.
+
+**facade.png**
+
+ultra wide landscape 2.4:1 photoreal editorial architectural detail photograph of magnificent modern glass office building curtain wall facade at sunset, sharply detailed aluminium profile grid curtain wall angled from bottom left to upper right in dynamic perspective, charcoal metal fins and slightly reflective blue glass reflecting streaks of soft clouds and a peach sun on right, left third is dark blue sky. Refined premium materials, cinematic, sophisticated, corporate. No text logos or people.
+
+**office.png**
+
+ultra wide landscape 2.4:1 photoreal editorial architectural photograph of minimalist luxury modern office interior, looking down dark wood panelled corridor on left and on right through aluminium framed glass office partitions of a softly lit boardroom with designer chairs, warm indirect ceiling strip lighting, twilight city skyline through window, charcoal black slim aluminium profiles very visible, exquisite materials. No text logos or people.
+
+**model.png**
+
+Landscape 4:3 image. Spectacular finely detailed isometric architectural physical model of a minimalist Bauhaus two-story glass office building isolated on a uniform light grey studio background (#e9eaeb), soft shadow. Full entire building visible, fills 88% of canvas, clean architectural visualisation viewed from above, high angle showing roof. White concrete horizontal slabs, black aluminium profile details and clear lightly blue tinted glass. On white flat roof a prominent rectangular glazed skylight. Left elevation fully glazed grid of curtain wall on both levels. Right elevation: on ground floor large sliding doors showing through to glass partitioned conference rooms, upstairs a setback terrace with a glass railing, a row of large windows and elegant horizontal brise soleil louvres over the windows. Very realistic detailed professional clean scale maquette, no text, no numbers, no symbols, no people, no graphics.

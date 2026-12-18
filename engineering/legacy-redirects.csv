@@ -1,0 +1,91 @@
+﻿legacy_path,new_path,status,notes
+/az,/az,keep,Locale homepage; preserve.
+/az/products,/az/products,keep or exact route mapping,Validate actual legacy catalogue route.
+/az/about,/az/about,keep,Rewrite content but preserve route if feasible.
+/az/contact,/az/contact,keep,Verify actual path before deploy.
+/az/blogs,/az/insights,301 only if editorial destination exists,Do not redirect placeholder posts to generic unrelated pages.
+/az/pages/privacy-policy,/az/privacy,301 or keep alias,Publish only legal-approved copy.
+/az/pages/terms-and-conditions,/az/terms,301 or keep alias,Publish only legal-approved copy.
+/en,/en,keep,Locale homepage; preserve.
+/en/products,/en/products,keep or exact route mapping,Validate actual legacy catalogue route.
+/en/about,/en/about,keep,Rewrite content but preserve route if feasible.
+/en/contact,/en/contact,keep,Verify actual path before deploy.
+/en/blogs,/en/insights,301 only if editorial destination exists,Do not redirect placeholder posts to generic unrelated pages.
+/en/pages/privacy-policy,/en/privacy,301 or keep alias,Publish only legal-approved copy.
+/en/pages/terms-and-conditions,/en/terms,301 or keep alias,Publish only legal-approved copy.
+/ru,/ru,keep,Locale homepage; preserve.
+/ru/products,/ru/products,keep or exact route mapping,Validate actual legacy catalogue route.
+/ru/about,/ru/about,keep,Rewrite content but preserve route if feasible.
+/ru/contact,/ru/contact,keep,Verify actual path before deploy.
+/ru/blogs,/ru/insights,301 only if editorial destination exists,Do not redirect placeholder posts to generic unrelated pages.
+/ru/pages/privacy-policy,/ru/privacy,301 or keep alias,Publish only legal-approved copy.
+/ru/pages/terms-and-conditions,/ru/terms,301 or keep alias,Publish only legal-approved copy.
+/az/product-details/bm-83,/az/products/hinged-systems/bm-83,candidate - verify old localized route,BM-83; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bm-83,/en/products/hinged-systems/bm-83,candidate - verify old localized route,BM-83; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bm-83,/ru/products/hinged-systems/bm-83,candidate - verify old localized route,BM-83; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bm-72,/az/products/hinged-systems/bm-72,candidate - verify old localized route,BM-72; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bm-72,/en/products/hinged-systems/bm-72,candidate - verify old localized route,BM-72; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bm-72,/ru/products/hinged-systems/bm-72,candidate - verify old localized route,BM-72; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bm-66,/az/products/hinged-systems/bm-66,candidate - verify old localized route,BM-66; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bm-66,/en/products/hinged-systems/bm-66,candidate - verify old localized route,BM-66; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bm-66,/ru/products/hinged-systems/bm-66,candidate - verify old localized route,BM-66; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bm-55,/az/products/hinged-systems/bm-55,candidate - verify old localized route,BM-55; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bm-55,/en/products/hinged-systems/bm-55,candidate - verify old localized route,BM-55; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bm-55,/ru/products/hinged-systems/bm-55,candidate - verify old localized route,BM-55; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/es-45-ey-45,/az/products/hinged-systems/es-45-ey-45,candidate - verify old localized route,ES-45 & EY-45; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/es-45-ey-45,/en/products/hinged-systems/es-45-ey-45,candidate - verify old localized route,ES-45 & EY-45; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/es-45-ey-45,/ru/products/hinged-systems/es-45-ey-45,candidate - verify old localized route,ES-45 & EY-45; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/v-60,/az/products/hinged-systems/v-60,candidate - verify old localized route,V-60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/v-60,/en/products/hinged-systems/v-60,candidate - verify old localized route,V-60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/v-60,/ru/products/hinged-systems/v-60,candidate - verify old localized route,V-60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/smartness-37,/az/products/hinged-systems/smartness-37,candidate - verify old localized route,Smartness 37; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/smartness-37,/en/products/hinged-systems/smartness-37,candidate - verify old localized route,Smartness 37; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/smartness-37,/ru/products/hinged-systems/smartness-37,candidate - verify old localized route,Smartness 37; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bm-60,/az/products/hinged-systems/bm-60,candidate - verify old localized route,BM-60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bm-60,/en/products/hinged-systems/bm-60,candidate - verify old localized route,BM-60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bm-60,/ru/products/hinged-systems/bm-60,candidate - verify old localized route,BM-60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bg-90-panel-cephe-sistemi,/az/products/curtain-wall-systems/bg-90-panel-cephe-sistemi,candidate - verify old localized route,BG-90 Panel Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bg-90-panel-cephe-sistemi,/en/products/curtain-wall-systems/bg-90-panel-cephe-sistemi,candidate - verify old localized route,BG-90 Panel Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bg-90-panel-cephe-sistemi,/ru/products/curtain-wall-systems/bg-90-panel-cephe-sistemi,candidate - verify old localized route,BG-90 Panel Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bg-60-giydirme-cephe-sistemi,/az/products/curtain-wall-systems/bg-60-giydirme-cephe-sistemi,candidate - verify old localized route,BG-60 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bg-60-giydirme-cephe-sistemi,/en/products/curtain-wall-systems/bg-60-giydirme-cephe-sistemi,candidate - verify old localized route,BG-60 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bg-60-giydirme-cephe-sistemi,/ru/products/curtain-wall-systems/bg-60-giydirme-cephe-sistemi,candidate - verify old localized route,BG-60 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bg-50-giydirme-cephe-sistemi,/az/products/curtain-wall-systems/bg-50-giydirme-cephe-sistemi,candidate - verify old localized route,BG-50 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bg-50-giydirme-cephe-sistemi,/en/products/curtain-wall-systems/bg-50-giydirme-cephe-sistemi,candidate - verify old localized route,BG-50 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bg-50-giydirme-cephe-sistemi,/ru/products/curtain-wall-systems/bg-50-giydirme-cephe-sistemi,candidate - verify old localized route,BG-50 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/ag-50-giydirme-cephe-sistemi,/az/products/curtain-wall-systems/ag-50-giydirme-cephe-sistemi,candidate - verify old localized route,AG-50 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/ag-50-giydirme-cephe-sistemi,/en/products/curtain-wall-systems/ag-50-giydirme-cephe-sistemi,candidate - verify old localized route,AG-50 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/ag-50-giydirme-cephe-sistemi,/ru/products/curtain-wall-systems/ag-50-giydirme-cephe-sistemi,candidate - verify old localized route,AG-50 Giydirme Cephe Sistemi; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bg50-steel,/az/products/curtain-wall-systems/bg50-steel,candidate - verify old localized route,BG50-STEEL; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bg50-steel,/en/products/curtain-wall-systems/bg50-steel,candidate - verify old localized route,BG50-STEEL; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bg50-steel,/ru/products/curtain-wall-systems/bg50-steel,candidate - verify old localized route,BG50-STEEL; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/gunes-qirici-sistemleri,/az/products/curtain-wall-systems/gunes-qirici-sistemleri,candidate - verify old localized route,Günəş Qırıcı Sistemləri; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/gunes-qirici-sistemleri,/en/products/curtain-wall-systems/gunes-qirici-sistemleri,candidate - verify old localized route,Günəş Qırıcı Sistemləri; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/gunes-qirici-sistemleri,/ru/products/curtain-wall-systems/gunes-qirici-sistemleri,candidate - verify old localized route,Günəş Qırıcı Sistemləri; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bk-77,/az/products/sliding-systems/bk-77,candidate - verify old localized route,BK-77; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bk-77,/en/products/sliding-systems/bk-77,candidate - verify old localized route,BK-77; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bk-77,/ru/products/sliding-systems/bk-77,candidate - verify old localized route,BK-77; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bs-66,/az/products/sliding-systems/bs-66,candidate - verify old localized route,BS-66; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bs-66,/en/products/sliding-systems/bs-66,candidate - verify old localized route,BS-66; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bs-66,/ru/products/sliding-systems/bs-66,candidate - verify old localized route,BS-66; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/s-4000,/az/products/sliding-systems/s-4000,candidate - verify old localized route,S-4000; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/s-4000,/en/products/sliding-systems/s-4000,candidate - verify old localized route,S-4000; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/s-4000,/ru/products/sliding-systems/s-4000,candidate - verify old localized route,S-4000; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/maestro-120,/az/products/sliding-systems/maestro-120,candidate - verify old localized route,Maestro 120; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/maestro-120,/en/products/sliding-systems/maestro-120,candidate - verify old localized route,Maestro 120; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/maestro-120,/ru/products/sliding-systems/maestro-120,candidate - verify old localized route,Maestro 120; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/maestro-89,/az/products/sliding-systems/maestro-89,candidate - verify old localized route,Maestro 89; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/maestro-89,/en/products/sliding-systems/maestro-89,candidate - verify old localized route,Maestro 89; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/maestro-89,/ru/products/sliding-systems/maestro-89,candidate - verify old localized route,Maestro 89; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/maestro-60,/az/products/sliding-systems/maestro-60,candidate - verify old localized route,Maestro 60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/maestro-60,/en/products/sliding-systems/maestro-60,candidate - verify old localized route,Maestro 60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/maestro-60,/ru/products/sliding-systems/maestro-60,candidate - verify old localized route,Maestro 60; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bob,/az/products/office-partition-systems/bob,candidate - verify old localized route,BOB; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bob,/en/products/office-partition-systems/bob,candidate - verify old localized route,BOB; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bob,/ru/products/office-partition-systems/bob,candidate - verify old localized route,BOB; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bpk,/az/products/office-partition-systems/bpk,candidate - verify old localized route,BPK; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bpk,/en/products/office-partition-systems/bpk,candidate - verify old localized route,BPK; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bpk,/ru/products/office-partition-systems/bpk,candidate - verify old localized route,BPK; preserve exact product destination; current slug/locale mapping not fully crawled.
+/az/product-details/bzb,/az/products/office-partition-systems/bzb,candidate - verify old localized route,BZB; preserve exact product destination; current slug/locale mapping not fully crawled.
+/en/product-details/bzb,/en/products/office-partition-systems/bzb,candidate - verify old localized route,BZB; preserve exact product destination; current slug/locale mapping not fully crawled.
+/ru/product-details/bzb,/ru/products/office-partition-systems/bzb,candidate - verify old localized route,BZB; preserve exact product destination; current slug/locale mapping not fully crawled.

@@ -1,0 +1,795 @@
+{
+  "schema_version": "1.0.0",
+  "source": "https://biriz.az/ (three locale routes)",
+  "audit_snapshot_date": "2026-12-18",
+  "default_locale": "az",
+  "supported_locales": [
+    "az",
+    "en",
+    "ru"
+  ],
+  "notice": "Evidence snapshot, not an approved technical datasheet. Null means not reliably captured. Source text and units are preserved where available; do not derive missing performance values.",
+  "expected_product_count": 23,
+  "products": [
+    {
+      "id": "hinged-bm-83",
+      "name": "BM-83",
+      "category": "Hinged Systems",
+      "slug": "bm-83",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bm-83",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Site presents BM-83 as an aluminium hinged system. Full long-form copy was not reliably captured in this audit export.",
+      "description_normalized": "Hinged aluminium system; use only the product attributes below until full source copy and the product datasheet are re-captured.",
+      "specifications": {
+        "frame_depth_mm": "83 or 91",
+        "sash_depth_mm": "91",
+        "profile_wall_thickness_mm": "1.6–2",
+        "max_glass_thickness_mm": "66",
+        "thermal_break_mm": "39",
+        "Uf_W_m2K": "1.266–1.937",
+        "alloy": "AA6063 / AlMgSi 0.5 F22",
+        "seals": "EPDM"
+      },
+      "claims_to_verify": [
+        "Uf values and test conditions",
+        "configuration-specific glass thickness"
+      ],
+      "source_media": [
+        "https://biriz.az/storage/129/BM-83-1.png"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full original description",
+        "opening configurations per variant",
+        "test reports",
+        "downloads",
+        "EN/RU translations"
+      ],
+      "confidence": "medium; page/product data surfaced, no source datasheet"
+    },
+    {
+      "id": "hinged-bm-72",
+      "name": "BM-72",
+      "category": "Hinged Systems",
+      "slug": "bm-72",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bm-72",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Site presents BM-72 as an aluminium hinged system with several opening configurations.",
+      "description_normalized": "Hinged aluminium system with listed thermal-break and opening variants; verify every option against the official system catalogue.",
+      "specifications": {
+        "frame_depth_mm": "72 or 80",
+        "sash_depth_mm": "80",
+        "profile_wall_thickness_mm": "1.6–2",
+        "max_glass_thickness_mm": "56",
+        "thermal_break_mm": "28",
+        "Uf_W_m2K": "1.36–2.54",
+        "alloy": "AA6063 / AlMgSi 0.5 F22",
+        "seals": "EPDM",
+        "opening_options": "inward / outward; hidden vent; tilt-turn; tilt-and-slide; folding (site-listed; verify applicability)"
+      },
+      "claims_to_verify": [
+        "which opening options apply to which frame variant",
+        "Uf values and test conditions"
+      ],
+      "source_media": [
+        "https://biriz.az/storage/130/BM-72-1.png"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full original description",
+        "test reports",
+        "downloads",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hinged-bm-66",
+      "name": "BM-66",
+      "category": "Hinged Systems",
+      "slug": "bm-66",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bm-66",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Site presents BM-66 as a hinged aluminium system.",
+      "description_normalized": "Hinged aluminium system with thermal-break and several opening types described by the source.",
+      "specifications": {
+        "frame_depth_mm": "66",
+        "sash_depth_mm": "74",
+        "profile_wall_thickness_mm": "1.6–2",
+        "max_glass_thickness_mm": "50",
+        "thermal_break_mm": "22",
+        "Uf_W_m2K": "1.98–2.81",
+        "alloy": "AA6063 (site-listed)",
+        "seals": "EPDM",
+        "opening_options": "inward / outward; hidden vent; tilt-turn; parallel sliding; folding (site-listed; verify applicability)"
+      },
+      "claims_to_verify": [
+        "Uf values and testing",
+        "whether all opening types belong to one configuration"
+      ],
+      "source_media": [],
+      "missing_fields": [
+        "verified SKU",
+        "full original description",
+        "technical drawings",
+        "test reports",
+        "media",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hinged-bm-55",
+      "name": "BM-55",
+      "category": "Hinged Systems",
+      "slug": "bm-55",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bm-55",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source describes a 55 mm frame hinged system and lists profile, glass and thermal values.",
+      "description_normalized": "Hinged aluminium system with a 55 mm frame depth. Preserve the source's ranges; validate performance values before using them as marketing claims.",
+      "specifications": {
+        "frame_depth_mm": "55",
+        "sash_depth_mm": "64.5",
+        "profile_wall_thickness_mm": "1.6–2",
+        "max_glass_thickness_mm": "40",
+        "thermal_break_mm": "15",
+        "Uf_W_m2K": "2.57–3.45",
+        "alloy": "AA6063 / AlMgSi 0.5 F22",
+        "seals": "EPDM"
+      },
+      "claims_to_verify": [
+        "Uf values and test conditions",
+        "profile wall thickness by extrusion"
+      ],
+      "source_media": [],
+      "missing_fields": [
+        "verified SKU",
+        "complete description",
+        "opening options",
+        "test reports",
+        "downloads",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-high for transcribed values"
+    },
+    {
+      "id": "hinged-es45-ey45",
+      "name": "ES-45 & EY-45",
+      "category": "Hinged Systems",
+      "slug": "es-45-ey-45",
+      "locale": "en",
+      "source_url": "https://biriz.az/en/product-details/es-45-ey-45",
+      "route_status": "observed English route",
+      "sku": null,
+      "source_description_observation": "Source describes ES-45 / EY-45 variants and reports a 45 mm frame depth, multiple sash depth values and Uf range.",
+      "description_normalized": "45 mm hinged aluminium system family with ES-45 and EY-45 variants; keep each variant's distinct sash and thermal-bar data separate after source confirmation.",
+      "specifications": {
+        "frame_depth_mm": "45",
+        "sash_depth_mm": "17.6 or 54.5 (source wording; variant mapping requires confirmation)",
+        "profile_wall_thickness_mm": "1.3–1.6",
+        "max_glass_thickness_mm": "24",
+        "thermal_break_mm": "14.8 (EY-45 listed)",
+        "Uf_W_m2K": "2.77–3.65",
+        "glazing_bead_range_mm": "5.5–32.7",
+        "opening_options": "inward / outward; flush / step (source-listed; map to variant)"
+      },
+      "claims_to_verify": [
+        "variant assignment for each dimension and opening mode",
+        "Uf method and conditions"
+      ],
+      "source_media": [],
+      "missing_fields": [
+        "verified SKU",
+        "full ES/EY-specific descriptions",
+        "variant diagrams",
+        "test reports",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hinged-v60",
+      "name": "V-60",
+      "category": "Hinged Systems",
+      "slug": "v-60",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/v-60",
+      "route_status": "observed AZ/EN product route",
+      "sku": null,
+      "source_description_observation": "Source describes 60 mm frame and sash dimensions and a non-thermal-break profile.",
+      "description_normalized": "60 mm non-thermally-broken hinged aluminium system; clearly label the non-thermal design and do not imply thermal insulation performance.",
+      "specifications": {
+        "frame_depth_mm": "60",
+        "sash_depth_mm": "60",
+        "profile_wall_thickness_mm": "1.5–2",
+        "max_glass_thickness_mm": "40",
+        "thermal_break_mm": "Not listed; source calls it non-thermal",
+        "opening_options": "inward / outward; flush (source-listed)"
+      },
+      "claims_to_verify": [
+        "glass compatibility by bead and sash",
+        "intended applications"
+      ],
+      "source_media": [],
+      "missing_fields": [
+        "verified SKU",
+        "complete description",
+        "alloy",
+        "seals",
+        "performance data",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hinged-smartness-37",
+      "name": "Smartness 37",
+      "category": "Hinged Systems",
+      "slug": "smartness-37",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/smartness-37",
+      "route_status": "observed AZ route; incomplete data",
+      "sku": null,
+      "source_description_observation": "Source page contains limited profile-depth information.",
+      "description_normalized": "Product record retained, but public page data is too incomplete for a technical marketing description.",
+      "specifications": {
+        "frame_depth_mm": "106",
+        "thermal_break_in_frame_mm": "39",
+        "sash_depth_mm": "35"
+      },
+      "claims_to_verify": [
+        "whether frame depth is total assembly depth",
+        "why no performance values are shown"
+      ],
+      "source_media": [],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "wall thickness",
+        "glass capacity",
+        "thermal value",
+        "alloy",
+        "seals",
+        "opening modes",
+        "technical drawings",
+        "EN/RU translations"
+      ],
+      "confidence": "low; partial page data"
+    },
+    {
+      "id": "hinged-bm-60",
+      "name": "BM-60",
+      "category": "Hinged Systems",
+      "slug": "bm-60",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bm-60",
+      "route_status": "observed AZ route",
+      "sku": null,
+      "source_description_observation": "Source lists a 60 mm frame, 68 mm sash and thermal specifications.",
+      "description_normalized": "60 mm hinged aluminium system with a source-listed thermal break and Uf range; verify test basis and variant conditions.",
+      "specifications": {
+        "frame_depth_mm": "60",
+        "sash_depth_mm": "68",
+        "profile_wall_thickness_mm": "1.6–2",
+        "max_glass_thickness_mm": "44",
+        "thermal_break_mm": "16",
+        "Uf_W_m2K": "2.27–3.26",
+        "alloy": "AA6063 / AlMgSi 0.5 F22",
+        "seals": "EPDM"
+      },
+      "claims_to_verify": [
+        "Uf values and test conditions",
+        "max glass by glazing bead"
+      ],
+      "source_media": [],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "opening configurations",
+        "test reports",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "curtain-bg90",
+      "name": "BG-90 Panel Cephe Sistemi",
+      "category": "Curtain Wall Systems",
+      "slug": "bg-90-panel-cephe-sistemi",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bg-90-panel-cephe-sistemi",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source describes a 90 mm visible profile family and publishes structural/profile dimensions and performance claims.",
+      "description_normalized": "90 mm curtain-wall system with source-listed mullion/transom depth ranges and thermal options. Performance figures are source-published claims only until original test reports are obtained.",
+      "specifications": {
+        "visible_profile_width_mm": "90",
+        "mullion_transom_depth_mm": "80–200",
+        "profile_wall_thickness_mm": "1.8–2.2",
+        "max_glass_thickness_mm": "50",
+        "thermal_break_mm": "16–75",
+        "Uf_W_m2K": "1.13–2.75",
+        "published_performance_claims": "EN 12207 Class 4 up to 600 Pa; EN 12154 up to 1350 Pa; EN 13830 1770 Pa; EN 13115 2655 Pa (source-published; test reports not retrieved)"
+      },
+      "claims_to_verify": [
+        "all cited standards, classes and pressure values with signed test reports",
+        "conditions/configuration for Uf",
+        "which standard each pressure value maps to"
+      ],
+      "source_media": [],
+      "missing_fields": [
+        "verified SKU",
+        "complete description",
+        "test certificates",
+        "drawings",
+        "EN/RU translations"
+      ],
+      "confidence": "medium for listed values; low for unverified compliance claims"
+    },
+    {
+      "id": "curtain-bg60",
+      "name": "BG-60 Giydirme Cephe Sistemi",
+      "category": "Curtain Wall Systems",
+      "slug": "bg-60-giydirme-cephe-sistemi",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bg-60-giydirme-cephe-sistemi",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source describes a 60 mm curtain wall system and lists alloy, gasket and thermal-break material options.",
+      "description_normalized": "60 mm curtain-wall profile system. Do not publish numeric thermal or structural performance until supporting documents are supplied.",
+      "specifications": {
+        "visible_profile_width_mm": "60",
+        "alloy": "AA6063 / AlMgSi 0.5 F22",
+        "seals": "EPDM / silicone gaskets",
+        "thermal_break_material": "PA66 GF25 or PVC (source-listed)"
+      },
+      "claims_to_verify": [
+        "exact system build-up, mullion/transom depths and structural capacities",
+        "which thermal-break material applies to which version"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "complete technical description",
+        "numeric Uf / air-water-wind ratings",
+        "test reports",
+        "media",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-low"
+    },
+    {
+      "id": "curtain-bg50",
+      "name": "BG-50 Giydirme Cephe Sistemi",
+      "category": "Curtain Wall Systems",
+      "slug": "bg-50-giydirme-cephe-sistemi",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bg-50-giydirme-cephe-sistemi",
+      "route_status": "observed; content conflict",
+      "sku": "BG-50 (page title/SKU display)",
+      "source_description_observation": "Page title and SKU identify BG-50, but the body description appears to describe BG50-STEEL.",
+      "description_normalized": "Quarantined duplicate/conflict record. Do not publish descriptive or technical copy until BİRİZ confirms whether this is a distinct BG-50 product or a mislabelled BG50-STEEL page.",
+      "specifications": {},
+      "claims_to_verify": [
+        "product identity",
+        "whether page body is copied from BG50-STEEL",
+        "official SKU and correct URL"
+      ],
+      "missing_fields": [
+        "reliable description",
+        "verified specification set",
+        "variant distinction",
+        "datasheet",
+        "EN/RU translations"
+      ],
+      "confidence": "low; known source discrepancy"
+    },
+    {
+      "id": "curtain-ag50",
+      "name": "AG-50 Giydirme Cephe Sistemi",
+      "category": "Curtain Wall Systems",
+      "slug": "ag-50-giydirme-cephe-sistemi",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/ag-50-giydirme-cephe-sistemi",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source describes 50 mm curtain wall system variants including capped, semi-capped and structural silicone approaches.",
+      "description_normalized": "50 mm curtain-wall family with multiple façade expression options. Explain the variants using approved technical drawings before making a configuration selector.",
+      "specifications": {
+        "visible_profile_width_mm": "50",
+        "mullion_profile_range_mm": "50–150",
+        "configurations": "capped; semi-capped; structural silicone; four-sided silicone; hidden vent / top-hung (source-listed)",
+        "seals": "EPDM / thermal-break components (source-listed)"
+      },
+      "claims_to_verify": [
+        "exact profile depth range and compatible configurations",
+        "structural silicone system approvals"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full original description",
+        "numeric performance ratings",
+        "test reports",
+        "drawings",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-low"
+    },
+    {
+      "id": "curtain-bg50-steel",
+      "name": "BG50-STEEL",
+      "category": "Curtain Wall Systems",
+      "slug": "bg50-steel",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bg50-steel",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source mentions a 50 mm visible width, internal steel box/bar options, EPDM seals and structural/capped glazing approaches.",
+      "description_normalized": "50 mm façade profile concept with steel reinforcement options. Structural and wind-load wording must remain unquantified unless the calculation basis and reports are supplied.",
+      "specifications": {
+        "visible_profile_width_mm": "50",
+        "reinforcement": "internal steel box or steel bar (source-listed; exact sizes absent)",
+        "seals": "EPDM",
+        "glazing_approaches": "structural silicone / capped (source-listed)"
+      },
+      "claims_to_verify": [
+        "steel insert dimensions, grade, corrosion protection and connection detail",
+        "wind-load claim and span limits",
+        "thermal-barrier construction"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "numeric performance/test data",
+        "engineering drawings",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-low"
+    },
+    {
+      "id": "curtain-sunshade",
+      "name": "Günəş Qırıcı Sistemləri",
+      "category": "Curtain Wall Systems",
+      "slug": "gunes-qirici-sistemleri",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/gunes-qirici-sistemleri",
+      "route_status": "observed/indexed product content; slug needs recheck",
+      "sku": "100150 (source-associated code; confirm)",
+      "source_description_observation": "Source describes fixed or adjustable sun-shading blades, including 100 mm and 120 mm options.",
+      "description_normalized": "Aluminium sun-shading system family with fixed or adjustable blade angle options; confirm configuration, blade size and code mapping before publication.",
+      "specifications": {
+        "blade_sizes_mm": "100 / 120",
+        "adjustment": "fixed / adjustable angle (source-listed)",
+        "example_profile_weight_kg_m": "0.968 for 100 mm (source-listed)",
+        "alloy": "AA6063 (source-listed)"
+      },
+      "claims_to_verify": [
+        "SKU 100150 mapping",
+        "blade geometry and fixing details",
+        "wind-load limits and tested spans"
+      ],
+      "missing_fields": [
+        "full description",
+        "complete blade options",
+        "datasheet",
+        "installation diagrams",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-low"
+    },
+    {
+      "id": "sliding-bk77",
+      "name": "BK-77",
+      "category": "Sliding Systems",
+      "slug": "bk-77",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bk-77",
+      "route_status": "route observed; body extraction blank/incomplete",
+      "sku": null,
+      "source_description_observation": "Category snippet repeats 'Kasa Dərinliyi 83 mm və ya 91 mm' three times; individual page body was blank in rendered extraction.",
+      "description_normalized": "Inventory-only placeholder. Do not infer frame dimensions or technical performance from the repeated category snippet.",
+      "specifications": {},
+      "claims_to_verify": [
+        "all technical characteristics",
+        "whether 83/91 mm snippet belongs to BK-77 or a different system"
+      ],
+      "missing_fields": [
+        "full description",
+        "frame/sash dimensions",
+        "glass capacity",
+        "thermal data",
+        "alloy",
+        "seals",
+        "drawings",
+        "translations"
+      ],
+      "confidence": "low; incomplete extraction"
+    },
+    {
+      "id": "sliding-bs66",
+      "name": "BS-66",
+      "category": "Sliding Systems",
+      "slug": "bs-66",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bs-66",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source describes a 66 mm double-track sliding system with a 38 mm sash and variants with thermal insulation.",
+      "description_normalized": "66 mm sliding system family with double-track frame; thermal-break information is listed for an insulated variant and should not be generalized to all versions.",
+      "specifications": {
+        "frame_depth_mm": "66 (double track)",
+        "sash_depth_mm": "38",
+        "profile_wall_thickness_mm": "1.3–1.5",
+        "max_glass_thickness_mm": "24",
+        "thermal_break_mm": "14.8 (insulated variant; source-listed)",
+        "alloy": "AA6063 / AlMgSi 0.5 F22",
+        "seals": "EPDM / pile strip"
+      },
+      "claims_to_verify": [
+        "variant-specific thermal-break data",
+        "operating sash weight and dimension limits"
+      ],
+      "source_media": [
+        "https://biriz.az/storage/144/BS-66.png"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "Uf and air/water/wind test values",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sliding-s4000",
+      "name": "S-4000",
+      "category": "Sliding Systems",
+      "slug": "s-4000",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/s-4000",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source lists alternative frame depths, sash depth, profile thickness, glazing and thermal-break dimensions.",
+      "description_normalized": "Lift-and-slide aluminium system with source-listed insulated construction. Preserve alternative frame-depth values as variants pending drawing confirmation.",
+      "specifications": {
+        "frame_depth_mm": "130 / 135 / 206",
+        "sash_depth_mm": "58",
+        "profile_wall_thickness_mm": "1.6",
+        "max_glass_thickness_mm": "42",
+        "thermal_break_mm": "15",
+        "Uf_W_m2K": "4.53",
+        "type": "insulated lift-slide (source-listed)"
+      },
+      "claims_to_verify": [
+        "frame depth mapping to system layouts",
+        "Uf value and conditions",
+        "hardware load limits"
+      ],
+      "source_media": [
+        "https://biriz.az/storage/145/S4000.png"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "complete description",
+        "test reports",
+        "opening/track drawings",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sliding-maestro120",
+      "name": "Maestro 120",
+      "category": "Sliding Systems",
+      "slug": "maestro-120",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/maestro-120",
+      "route_status": "observed route / source indexed",
+      "sku": null,
+      "source_description_observation": "Source lists a 120 mm frame depth, Uf range, AA6063 alloy, EPDM and finned pile seals.",
+      "description_normalized": "Sliding system with 120 mm frame depth and published Uf range. Confirm the full system layout and test basis before presenting performance claims.",
+      "specifications": {
+        "frame_depth_mm": "120",
+        "Uf_W_m2K": "2.96–4.61",
+        "alloy": "AA6063 (source-listed)",
+        "seals": "EPDM / finned pile (source-listed)"
+      },
+      "claims_to_verify": [
+        "what the Uf range represents",
+        "sash depth, glass capacity and track configuration"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "complete dimensions",
+        "test reports",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-low"
+    },
+    {
+      "id": "sliding-maestro89",
+      "name": "Maestro 89",
+      "category": "Sliding Systems",
+      "slug": "maestro-89",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/maestro-89",
+      "route_status": "observed route / source indexed",
+      "sku": null,
+      "source_description_observation": "Source lists frame depths 89.7 or 134.3 mm, sash depth 36.4 mm and 16 mm thermal barrier.",
+      "description_normalized": "Sliding system family with two source-listed frame depths and 16 mm thermal barrier; preserve each variant separately in final product data.",
+      "specifications": {
+        "frame_depth_mm": "89.7 or 134.3",
+        "sash_depth_mm": "36.4",
+        "profile_wall_thickness_mm": "1.3–1.5",
+        "max_glass_thickness_mm": "24",
+        "thermal_break_mm": "16",
+        "Uf_W_m2K": "<3.60"
+      },
+      "claims_to_verify": [
+        "which frame depth belongs to each rail/system configuration",
+        "Uf calculation/test conditions"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "complete description",
+        "alloy/seals",
+        "test reports",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sliding-maestro60",
+      "name": "Maestro 60",
+      "category": "Sliding Systems",
+      "slug": "maestro-60",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/maestro-60",
+      "route_status": "observed route / source indexed",
+      "sku": null,
+      "source_description_observation": "Source describes a folding/accordion system with 60 mm frame and sash, thermal break and EPDM seals.",
+      "description_normalized": "60 mm folding aluminium door system; confirm the stated 24–45 mm glazing range and tested thermal value by panel configuration.",
+      "specifications": {
+        "frame_depth_mm": "60",
+        "sash_depth_mm": "60",
+        "profile_wall_thickness_mm": "1.6",
+        "max_glass_thickness_mm": "24–45 (source wording/range requires confirmation)",
+        "thermal_break_mm": "16",
+        "Uf_W_m2K": "<3.52",
+        "seals": "EPDM four sides (source-listed)",
+        "type": "folding / accordion system (source-listed)"
+      },
+      "claims_to_verify": [
+        "glass thickness range and bead variants",
+        "Uf test conditions and panel layout"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "hardware load limits",
+        "test reports",
+        "EN/RU translations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "office-bob",
+      "name": "BOB",
+      "category": "Office Partition Systems",
+      "slug": "bob",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bob",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source lists profile widths 70 and 99 mm, sash 45 mm, glazing options and weight notation '1,100–1,127 kg/m'.",
+      "description_normalized": "Office partition profile system; weight is intentionally left as the original ambiguous string pending confirmation of decimal/thousands separator and unit.",
+      "specifications": {
+        "profile_width_mm": "70 / 99",
+        "sash_depth_mm": "45",
+        "glazing": "single / double (source-listed)",
+        "weight_original": "1,100–1,127 kg/m (ambiguous notation; do not normalize)"
+      },
+      "claims_to_verify": [
+        "weight unit and decimal separator",
+        "glass thickness ranges and acoustic claims if any"
+      ],
+      "source_media": [
+        "https://biriz.az/storage/149/BOB.png"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "wall thickness",
+        "alloy",
+        "seals",
+        "technical drawings",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-low"
+    },
+    {
+      "id": "office-bpk",
+      "name": "BPK",
+      "category": "Office Partition Systems",
+      "slug": "bpk",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bpk",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source describes telescopic adjustable trim, glazing or alternative panels and corner cleat references 111286 / 111289 / 111291.",
+      "description_normalized": "Office partition system with adjustable telescopic trim and selectable infill; list connector codes as source references only until approved component schedule is obtained.",
+      "specifications": {
+        "adjustment": "telescopic adjustable trim",
+        "infill": "glass or alternative panel (source-listed)",
+        "corner_cleat_codes": "111286 / 111289 / 111291 (source-listed)",
+        "materials": "aluminium / EPDM (source-listed)"
+      },
+      "claims_to_verify": [
+        "connector part numbers and compatibility",
+        "panel thickness and assembly details"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "profile dimensions",
+        "weight",
+        "drawings",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-low"
+    },
+    {
+      "id": "office-bzb",
+      "name": "BZB",
+      "category": "Office Partition Systems",
+      "slug": "bzb",
+      "locale": "az",
+      "source_url": "https://biriz.az/az/product-details/bzb",
+      "route_status": "observed product route",
+      "sku": null,
+      "source_description_observation": "Source describes fixed-trim interior door/partition, 45 mm frame width, single/double glazing and profile-weight values.",
+      "description_normalized": "Office partition/interior door system with fixed trim and single- or double-glazed layouts; verify glass limits and the component schedule.",
+      "specifications": {
+        "frame_width_mm": "45",
+        "glazing": "single / double",
+        "glass_thickness_mm": "10–12 (source listing; verify layout)",
+        "profile_weight_kg_m": "0.661 and 0.382 (source-listed; profile mapping absent)",
+        "connector_code": "111290 (source-listed; verify)"
+      },
+      "claims_to_verify": [
+        "weight-to-profile mapping",
+        "glass thickness and single/double build-up",
+        "connector compatibility"
+      ],
+      "missing_fields": [
+        "verified SKU",
+        "full description",
+        "alloy",
+        "gasket detail",
+        "drawings",
+        "EN/RU translations"
+      ],
+      "confidence": "medium-low"
+    }
+  ],
+  "empty_categories": [
+    {
+      "name": "Roof Skylights / Dam işıqlığı",
+      "product_count": 0,
+      "instruction": "Keep category visible only if business confirms; do not create products."
+    },
+    {
+      "name": "Railings / Məhəccər",
+      "product_count": 0,
+      "instruction": "Keep category visible only if business confirms; do not create products."
+    }
+  ]
+}

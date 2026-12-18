@@ -1,0 +1,108 @@
+{
+  "archive_version": "1.0.0",
+  "snapshot_date": "2026-12-18",
+  "purpose": "Representative preserved legacy observations; not a full raw HTML/CMS dump.",
+  "homepage": {
+    "az": {
+      "source": "https://biriz.az/az",
+      "captured_observations": [
+        "Product-oriented hero text references slim-profile sliding systems and office partitions.",
+        "Product categories include Hinged Systems, Curtain Wall Systems, Sliding Systems, Office Partition Systems, Roof Skylights and Railings."
+      ]
+    },
+    "en": {
+      "source": "https://biriz.az/en",
+      "captured_observations": [
+        "Hero slide text includes literal 'test'."
+      ]
+    },
+    "ru": {
+      "source": "https://biriz.az/ru",
+      "captured_observations": [
+        "Hero slide text includes literal 'test'."
+      ]
+    }
+  },
+  "about": {
+    "az": {
+      "source": "https://biriz.az/az/about",
+      "captured_observations": [
+        "Heading includes literal 'test'.",
+        "Page states '9 İllik təcrübə' (nine years of experience); source claim only, owner to confirm."
+      ]
+    },
+    "en": {
+      "source": "https://biriz.az/en/about",
+      "captured_observations": [
+        "Heading includes literal 'test'.",
+        "Body text appears Azerbaijani rather than translated English."
+      ]
+    },
+    "ru": {
+      "source": "https://biriz.az/ru/about",
+      "captured_observations": [
+        "Heading includes literal 'test'.",
+        "Body text appears Azerbaijani rather than translated Russian."
+      ]
+    }
+  },
+  "faq": {
+    "locales": [
+      "az",
+      "en",
+      "ru"
+    ],
+    "captured_observations": [
+      "Entries contain placeholder pseudo-Latin text; not suitable for reuse as real FAQs."
+    ]
+  },
+  "blog": {
+    "locales": [
+      "az",
+      "en",
+      "ru"
+    ],
+    "captured_observations": [
+      "Listing shows nine pseudo-Latin placeholder titles per locale.",
+      "Example EN titles: praesentium odio; Nulla maxime; Dolorem doloribus; Error neque; Minima quis.",
+      "Example AZ titles: qui id; Aut tempore; Qui quo; Laborum ipsa.",
+      "Example RU titles: quos dignissimos; Voluptas porro; Voluptatibus sapiente.",
+      "Sample article body is pseudo-Latin placeholder text."
+    ]
+  },
+  "legal": {
+    "privacy": {
+      "source_pattern": "/{locale}/pages/privacy-policy",
+      "captured_observations": [
+        "Contains '[Your App Name]' template placeholder.",
+        "Generic app/account/payment-oriented language does not establish BİRİZ's actual processing practices."
+      ]
+    },
+    "terms": {
+      "source_pattern": "/{locale}/pages/terms-and-conditions",
+      "captured_observations": [
+        "Generic template clauses; email/contact string appears incomplete or malformed."
+      ]
+    }
+  },
+  "navigation": {
+    "captured_observations": [
+      "Homepage catalogue/search dropdown includes unrelated generic categories such as Apple products, audio, cameras, gaming accessories, headphones, laptop/tablet, servers/workstations and smartphones/wearables."
+    ]
+  },
+  "contact": {
+    "captured_observations": [
+      "Header/product WhatsApp shows +994 70 238 66 38.",
+      "Footer/contact area shows different malformed-looking number +099 532 01 01 / +0995320101.",
+      "Email is Cloudflare-protected and was not reliably recovered.",
+      "Instagram target is generic https://www.instagram.com/.",
+      "Third-party directory suggests Ziya Bunyadov Avenue 67a, Baku; not an official verified address."
+    ]
+  },
+  "product_discrepancies": {
+    "BG-50": "Page title/SKU identifies BG-50 while body content appears to describe BG50-STEEL.",
+    "BK-77": "Rendered page body was blank/incomplete; category snippet repeats 'Kasa Dərinliyi 83 mm və ya 91 mm' three times.",
+    "BOB": "Weight notation '1,100–1,127 kg/m' is ambiguous. Preserve verbatim.",
+    "media": "Several sampled profile renders visibly contain Burak Aluminium branding; the commercial/rights relationship with BİRİZ is unverified."
+  }
+}

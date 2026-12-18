@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.server/
+.env
+qa-output/
+.DS_Store
+generated/

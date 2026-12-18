@@ -1,0 +1,825 @@
+{
+  "/robots.txt": {
+    "status": 200,
+    "files": []
+  },
+  "/az": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/sitemap.xml": {
+    "status": 200,
+    "files": [
+      "<loc>https://biriz.az/storage/products/pdfs/hIGI8KbCLr4aUPrFAhh8rIUOYxwOBbT5IAtzEqmt.pdf"
+    ]
+  },
+  "/az/products?category=surme-sistemler": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/products?category=asma-fasad": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/products?category=menteseli-sistemler": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/products?category=meheccer": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/products?category=dam-isiqligi": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/products?category=ofis-bolme-sistemleri": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/products": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/contact": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/product-details/bg-90-panel-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bg50-steel": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/about": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/product-details/s-4000": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bk-77": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bg-60-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bg-50-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/gunes-qirici-sistemleri": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bob": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/ag-50-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bpk": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/pages/terms-and-conditions": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/product-details/bzb": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/pages/privacy-policy": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/faq": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/blogs": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/products?category=asma-fasad": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/products?category=surme-sistemler": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/products?category=menteseli-sistemler": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/products?category=dam-isiqligi": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/products?category=meheccer": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/products?category=ofis-bolme-sistemleri": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/products": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bg-90-panel-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/contact": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bg50-steel": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/about": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bk-77": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bg-60-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bg-50-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/s-4000": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/ag-50-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/gunes-qirici-sistemleri": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bpk": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bob": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/pages/privacy-policy": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bzb": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/pages/terms-and-conditions": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/faq": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/products?category=asma-fasad": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/blogs": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/products?category=surme-sistemler": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/products?category=menteseli-sistemler": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/products?category=dam-isiqligi": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/products?category=meheccer": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/products?category=ofis-bolme-sistemleri": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/products": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/about": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/product-details/bg50-steel": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/contact": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/product-details/bg-90-panel-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bg-60-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bk-77": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/s-4000": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bg-50-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/ag-50-giydirme-cephe-sistemi": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/gunes-qirici-sistemleri": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bpk": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bob": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bzb": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/faq": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/pages/privacy-policy": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/pages/terms-and-conditions": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/product-details/bm-72": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/blogs": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/product-details/bm-83": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bm-66": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/v-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/es-45-ey-45": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": [
+      "/storage/products/pdfs/hIGI8KbCLr4aUPrFAhh8rIUOYxwOBbT5IAtzEqmt.pdf"
+    ]
+  },
+  "/az/product-details/bm-55": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/smartness-37": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/maestro-89": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/maestro-120": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bm-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/product-details/bs-66": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/aut-tempore": {
+    "status": 200,
+    "title": "Aut tempore | Biriz.az",
+    "files": []
+  },
+  "/az/index.html": {
+    "status": 200,
+    "files": []
+  },
+  "/az/product-details/maestro-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/products?page=2": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/blog-details/assumenda-ea": {
+    "status": 200,
+    "title": "Assumenda ea | Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/laborum-ipsa": {
+    "status": 200,
+    "title": "Laborum ipsa | Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/qui-quo": {
+    "status": 200,
+    "title": "Qui quo | Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/at-illo": {
+    "status": 200,
+    "title": "At illo | Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/velit-ullam": {
+    "status": 200,
+    "title": "Velit ullam | Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/dolor-est": {
+    "status": 200,
+    "title": "Dolor est | Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/illo-et": {
+    "status": 200,
+    "title": "Illo et | Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/quos-et": {
+    "status": 200,
+    "title": "Quos et | Biriz.az",
+    "files": []
+  },
+  "/az/blogs?page=2": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/az/blog-details/fuga-perspiciatis": {
+    "status": 200,
+    "title": "Fuga perspiciatis | Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/minima-unde": {
+    "status": 200,
+    "title": "Minima unde | Biriz.az",
+    "files": []
+  },
+  "/az/products?page=1": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bs-66": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/az/blog-details/eligendi-et": {
+    "status": 200,
+    "title": "Eligendi et | Biriz.az",
+    "files": []
+  },
+  "/az/blogs?page=1": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/product-details/maestro-120": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/maestro-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bm-72": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bm-83": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/maestro-89": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/es-45-ey-45": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": [
+      "/storage/products/pdfs/hIGI8KbCLr4aUPrFAhh8rIUOYxwOBbT5IAtzEqmt.pdf"
+    ]
+  },
+  "/ru/product-details/bm-55": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bm-66": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/v-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/smartness-37": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/product-details/bm-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/products?page=2": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/index.html": {
+    "status": 200,
+    "files": []
+  },
+  "/ru/blog-details/qui-quo": {
+    "status": 200,
+    "title": "Sequi accusantium | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/aut-tempore": {
+    "status": 200,
+    "title": "Voluptas porro | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/assumenda-ea": {
+    "status": 200,
+    "title": "Voluptatibus sapiente | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/laborum-ipsa": {
+    "status": 200,
+    "title": "Consequuntur rem | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/illo-et": {
+    "status": 200,
+    "title": "Optio nostrum | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/at-illo": {
+    "status": 200,
+    "title": "Laboriosam at | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/dolor-est": {
+    "status": 200,
+    "title": "Nostrum aliquam | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/quos-et": {
+    "status": 200,
+    "title": "Sit culpa | Biriz.az",
+    "files": []
+  },
+  "/en/product-details/maestro-120": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/velit-ullam": {
+    "status": 200,
+    "title": "Quis incidunt | Biriz.az",
+    "files": []
+  },
+  "/ru/blogs?page=2": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/product-details/bs-66": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/maestro-89": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bm-83": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bm-72": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/maestro-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/v-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/es-45-ey-45": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": [
+      "/storage/products/pdfs/hIGI8KbCLr4aUPrFAhh8rIUOYxwOBbT5IAtzEqmt.pdf"
+    ]
+  },
+  "/en/product-details/bm-66": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bm-55": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/index.html": {
+    "status": 200,
+    "files": []
+  },
+  "/en/products?page=2": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/product-details/smartness-37": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/product-details/bm-60": {
+    "status": 200,
+    "title": "| Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/assumenda-ea": {
+    "status": 200,
+    "title": "Dolorem doloribus | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/aut-tempore": {
+    "status": 200,
+    "title": "Nulla maxime | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/laborum-ipsa": {
+    "status": 200,
+    "title": "Minima quis | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/qui-quo": {
+    "status": 200,
+    "title": "Error neque | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/illo-et": {
+    "status": 200,
+    "title": "Aut voluptas | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/quos-et": {
+    "status": 200,
+    "title": "Ducimus aspernatur | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/dolor-est": {
+    "status": 200,
+    "title": "Illum aspernatur | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/at-illo": {
+    "status": 200,
+    "title": "Adipisci et | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/fuga-perspiciatis": {
+    "status": 200,
+    "title": "Voluptatem repellat | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/velit-ullam": {
+    "status": 200,
+    "title": "Nihil cupiditate | Biriz.az",
+    "files": []
+  },
+  "/ru/products?page=1": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/blogs?page=2": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/blogs?page=1": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/eligendi-et": {
+    "status": 200,
+    "title": "Cupiditate enim | Biriz.az",
+    "files": []
+  },
+  "/ru/blog-details/minima-unde": {
+    "status": 200,
+    "title": "Facere eius | Biriz.az",
+    "files": []
+  },
+  "/en/products?page=1": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/blog-details/eligendi-et": {
+    "status": 200,
+    "title": "Adipisci ex | Biriz.az",
+    "files": []
+  },
+  "/en/blog-details/minima-unde": {
+    "status": 200,
+    "title": "Et labore | Biriz.az",
+    "files": []
+  },
+  "/en/blogs?page=1": {
+    "status": 200,
+    "title": "Biriz.az - Onlayn Mağaza | biriz.az",
+    "files": []
+  },
+  "/en/blog-details/fuga-perspiciatis": {
+    "status": 200,
+    "title": "Doloribus cum | Biriz.az",
+    "files": []
+  }
+}

@@ -1,0 +1,51 @@
+﻿locale,page_type,route,status,notes
+az,home,/az,inspected,"Hero, header, navigation, category dropdown and footer reviewed."
+az,products listing,/az/products,inspected/indexed,Catalogue and category baseline reviewed.
+az,about,/az/about,inspected,Test heading; translation inconsistency.
+az,contact,/az/contact,linked/partially inspected,Phone/email/form/map evidence; contact conflicts remain.
+az,FAQ,/az/faq,inspected; route slug validate,Placeholder pseudo-Latin content; exact route may be linked alias.
+az,blog listing,/az/blogs,inspected,Nine placeholder titles observed.
+az,blog details,/az/blog-details/<article-slug>,inspected sample,Pseudo-Latin article body; slug varies.
+az,terms,/az/pages/terms-and-conditions,inspected,"Generic/legal template, requires legal rewrite."
+az,privacy,/az/pages/privacy-policy,inspected,"Contains [Your App Name], requires legal rewrite."
+en,home,/en,inspected,"Hero, header, navigation, category dropdown and footer reviewed."
+en,products listing,/en/products,inspected/indexed,Catalogue and category baseline reviewed.
+en,about,/en/about,inspected,Test heading; translation inconsistency.
+en,contact,/en/contact,linked/partially inspected,Phone/email/form/map evidence; contact conflicts remain.
+en,FAQ,/en/faq,inspected; route slug validate,Placeholder pseudo-Latin content; exact route may be linked alias.
+en,blog listing,/en/blogs,inspected,Nine placeholder titles observed.
+en,blog details,/en/blog-details/<article-slug>,inspected sample,Pseudo-Latin article body; slug varies.
+en,terms,/en/pages/terms-and-conditions,inspected,"Generic/legal template, requires legal rewrite."
+en,privacy,/en/pages/privacy-policy,inspected,"Contains [Your App Name], requires legal rewrite."
+ru,home,/ru,inspected,"Hero, header, navigation, category dropdown and footer reviewed."
+ru,products listing,/ru/products,inspected/indexed,Catalogue and category baseline reviewed.
+ru,about,/ru/about,inspected,Test heading; translation inconsistency.
+ru,contact,/ru/contact,linked/partially inspected,Phone/email/form/map evidence; contact conflicts remain.
+ru,FAQ,/ru/faq,inspected; route slug validate,Placeholder pseudo-Latin content; exact route may be linked alias.
+ru,blog listing,/ru/blogs,inspected,Nine placeholder titles observed.
+ru,blog details,/ru/blog-details/<article-slug>,inspected sample,Pseudo-Latin article body; slug varies.
+ru,terms,/ru/pages/terms-and-conditions,inspected,"Generic/legal template, requires legal rewrite."
+ru,privacy,/ru/pages/privacy-policy,inspected,"Contains [Your App Name], requires legal rewrite."
+az,product detail,/az/product-details/bm-83,observed product route,BM-83 — catalogue record hinged-bm-83; see JSON for limitations.
+az,product detail,/az/product-details/bm-72,observed product route,BM-72 — catalogue record hinged-bm-72; see JSON for limitations.
+az,product detail,/az/product-details/bm-66,observed product route,BM-66 — catalogue record hinged-bm-66; see JSON for limitations.
+az,product detail,/az/product-details/bm-55,observed product route,BM-55 — catalogue record hinged-bm-55; see JSON for limitations.
+en,product detail,/en/product-details/es-45-ey-45,observed English route,ES-45 & EY-45 — catalogue record hinged-es45-ey45; see JSON for limitations.
+az,product detail,/az/product-details/v-60,observed AZ/EN product route,V-60 — catalogue record hinged-v60; see JSON for limitations.
+az,product detail,/az/product-details/smartness-37,observed AZ route; incomplete data,Smartness 37 — catalogue record hinged-smartness-37; see JSON for limitations.
+az,product detail,/az/product-details/bm-60,observed AZ route,BM-60 — catalogue record hinged-bm-60; see JSON for limitations.
+az,product detail,/az/product-details/bg-90-panel-cephe-sistemi,observed product route,BG-90 Panel Cephe Sistemi — catalogue record curtain-bg90; see JSON for limitations.
+az,product detail,/az/product-details/bg-60-giydirme-cephe-sistemi,observed product route,BG-60 Giydirme Cephe Sistemi — catalogue record curtain-bg60; see JSON for limitations.
+az,product detail,/az/product-details/bg-50-giydirme-cephe-sistemi,observed; content conflict,BG-50 Giydirme Cephe Sistemi — catalogue record curtain-bg50; see JSON for limitations.
+az,product detail,/az/product-details/ag-50-giydirme-cephe-sistemi,observed product route,AG-50 Giydirme Cephe Sistemi — catalogue record curtain-ag50; see JSON for limitations.
+az,product detail,/az/product-details/bg50-steel,observed product route,BG50-STEEL — catalogue record curtain-bg50-steel; see JSON for limitations.
+az,product detail,/az/product-details/gunes-qirici-sistemleri,observed/indexed product content; slug needs recheck,Günəş Qırıcı Sistemləri — catalogue record curtain-sunshade; see JSON for limitations.
+az,product detail,/az/product-details/bk-77,route observed; body extraction blank/incomplete,BK-77 — catalogue record sliding-bk77; see JSON for limitations.
+az,product detail,/az/product-details/bs-66,observed product route,BS-66 — catalogue record sliding-bs66; see JSON for limitations.
+az,product detail,/az/product-details/s-4000,observed product route,S-4000 — catalogue record sliding-s4000; see JSON for limitations.
+az,product detail,/az/product-details/maestro-120,observed route / source indexed,Maestro 120 — catalogue record sliding-maestro120; see JSON for limitations.
+az,product detail,/az/product-details/maestro-89,observed route / source indexed,Maestro 89 — catalogue record sliding-maestro89; see JSON for limitations.
+az,product detail,/az/product-details/maestro-60,observed route / source indexed,Maestro 60 — catalogue record sliding-maestro60; see JSON for limitations.
+az,product detail,/az/product-details/bob,observed product route,BOB — catalogue record office-bob; see JSON for limitations.
+az,product detail,/az/product-details/bpk,observed product route,BPK — catalogue record office-bpk; see JSON for limitations.
+az,product detail,/az/product-details/bzb,observed product route,BZB — catalogue record office-bzb; see JSON for limitations.

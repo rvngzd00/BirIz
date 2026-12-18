@@ -1,0 +1,86 @@
+{
+  "public/media/villa.webp": {
+    "width": 1942,
+    "height": 809,
+    "size": 324178,
+    "sha256": "c73cb3e517f95ab6baa065ee3a995b2fcd6ab422ed6f1a8f5dd20bc6650758c9",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/villa-small.webp": {
+    "width": 1000,
+    "height": 417,
+    "size": 102032,
+    "sha256": "2a0173671cbcfb65883409ef51f14372583a58c4f092aa3116523331021771d2",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/facade.webp": {
+    "width": 1942,
+    "height": 809,
+    "size": 162924,
+    "sha256": "27b070ed7fc8be7078a2eaad41fb050cb970ea79612ade72b6a2e91a0469ecba",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/facade-small.webp": {
+    "width": 1000,
+    "height": 417,
+    "size": 62700,
+    "sha256": "1747a2b6790b3f756f2e148c5473b760b7ae8621273d1326053bdb62f203bbf3",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/office.webp": {
+    "width": 1942,
+    "height": 809,
+    "size": 183226,
+    "sha256": "35be8653dab8a54749d355feb7be6cab8ed234f36f850d2e6f0e720d16e2c0af",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/office-small.webp": {
+    "width": 1000,
+    "height": 417,
+    "size": 61896,
+    "sha256": "6e4d010ad7b7bc63d32e8d833797b0566e343ab8e80d780e55263c4f923b05d4",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/model.webp": {
+    "width": 1448,
+    "height": 1086,
+    "size": 168456,
+    "sha256": "e2851ca95edbeb7ecb8e90d645a2a8e30910984084f56fdc29e2e4593bbfb5d2",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/model-small.webp": {
+    "width": 1000,
+    "height": 750,
+    "size": 93860,
+    "sha256": "7996aa7851d4d2b6a1dc495feddd5c87406bf4457efd00932fc91be582ee2531",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/family0.webp": {
+    "width": 622,
+    "height": 622,
+    "size": 53618,
+    "sha256": "40b2e0f97950513c86e2d2cb264c7d857be5c8407c9e568ffd5ebf46dfabb169",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/family1.webp": {
+    "width": 622,
+    "height": 622,
+    "size": 53662,
+    "sha256": "b2020bc246fc519b4c47e883d8a6b55d3bc614fa4865990f5720fb5b8b220dad",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/family2.webp": {
+    "width": 622,
+    "height": 622,
+    "size": 85442,
+    "sha256": "83b51447c85e4b8a9bb8e33e9edca14b6290353171522c6e9c7a9b16df017dfe",
+    "status": "Generated illustration, owner review pending"
+  },
+  "public/media/family3.webp": {
+    "width": 622,
+    "height": 622,
+    "size": 54876,
+    "sha256": "e7bfd2bed22fdd9c20e54d83c1821d47cdfe77ec9baa69012a5cd0e947431834",
+    "status": "Generated illustration, owner review pending"
+  }
+}
