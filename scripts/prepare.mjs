@@ -22,6 +22,8 @@ const catalogue = products.map(
     if (family < 0) throw Error(category);
     // Keep observed, single-valued fields separate from reviewed engineering data.
     const facts = {};
+    // Catalogue observations with alternatives must never become approved dimensions.
+    const observations = {};
     if (
       ![
         "es-45-ey-45",
@@ -30,6 +32,25 @@ const catalogue = products.map(
         "bg-50-giydirme-cephe-sistemi",
       ].includes(slug)
     ) {
+      for (const k of [
+        "frame_depth_mm",
+        "profile_wall_thickness_mm",
+        "thermal_break_mm",
+        "max_glass_thickness_mm",
+        "mullion_transom_depth_mm",
+        "mullion_profile_range_mm",
+        "profile_width_mm",
+        "blade_sizes_mm",
+      ]) {
+        if (/^\d+(?:\.\d+)?(?:(?: or | \/ |–)\d+(?:\.\d+)?)*$/.test(s[k]))
+          observations[k] = s[k].replaceAll(" or ", " / ") + " mm";
+      }
+      if (s.opening_options?.startsWith("inward / outward"))
+        observations.opening = "inOut";
+      if (s.type?.startsWith("insulated lift-slide"))
+        observations.opening = "liftSlide";
+      if (s.type?.startsWith("folding / accordion"))
+        observations.opening = "folding";
       for (const k of allowed) {
         const value = s[k];
         if (
@@ -61,7 +82,7 @@ const catalogue = products.map(
         review.variant === "all"
       );
     });
-    return { id, name, slug, family, facts, approved };
+    return { id, name, slug, family, facts, observations, approved };
   },
 );
 if (new Set(catalogue.map((p) => p.id)).size !== 23)

@@ -8,12 +8,18 @@
     "dev": "npm run build && npm start",
     "test": "node --test tests/*.test.js",
     "qa": "node tests/browser.js",
-    "prebuild": "node scripts/prepare.mjs"
+    "prebuild": "node scripts/prepare.mjs",
+    "qa:experience": "node tests/experience.js",
+    "build:vercel": "npm run build && node scripts/vercel.mjs && node scripts/check-vercel.mjs",
+    "package:vercel": "sh scripts/package-vercel.sh"
   },
   "dependencies": {
-    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/onest": "^5.3.2",
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "axe-core": "^4.14.1",

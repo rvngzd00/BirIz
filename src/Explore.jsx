@@ -1,22 +1,39 @@
-import React, { useState } from "react";
-import { useSite, Photo, Link, Icon, number } from "./shared";
+import React, { useState, useRef, useEffect } from "react";
+import { useSite, Photo, Link, Icon, SystemMark } from "./shared";
 import { familyPath } from "./routes";
-
+import { Lab } from "./Lab";
 const pins = [
-  [56, 54],
-  [21, 47],
-  [71, 79],
-  [86, 69],
+  [56, 55],
+  [23, 49],
+  [69, 78],
+  [85, 70],
   [46, 22],
-  [62, 63],
-  [77, 39],
+  [66, 62],
+  [78, 38],
+];
+const zones = [
+  "459,410 614,370 614,441 459,491",
+  "30,146 432,352 432,675 30,431",
+  "600,535 769,487 769,637 600,686",
+  "772,486 965,430 965,579 772,634",
+  "228,105 377,70 700,196 700,214 529,259 228,126",
+  "455,451 507,480 978,353 978,400 507,529 455,501",
+  "458,351 889,234 889,293 458,412",
 ];
 export function Explorer() {
   const { t, base, items } = useSite();
-  const [focus, select] = useState(1);
+  const [focus, select] = useState(null);
+  const [x, y] = pins[focus ?? 1];
+  const scale = focus === null ? 1 : focus === 1 ? 1.32 : 1.55;
+  const move = (pos) =>
+    Math.max(100 * (1 - scale), Math.min(0, 50 - pos * scale));
+  const toggle = (i) => select(i === focus ? null : i);
+  const related = items.filter(
+    (p) => (p.slug === "gunes-qirici-sistemleri" ? 6 : p.family) === focus,
+  );
   return (
     <section className="pale">
-      <div className="wrap section split">
+      <div className="wrap section split explorer">
         <div>
           <h2>{t.building}</h2>
           <p>{t.question}</p>
@@ -25,52 +42,90 @@ export function Explorer() {
               <button
                 key={i}
                 aria-pressed={i === focus}
-                onClick={() => select(i)}
+                onClick={() => toggle(i)}
               >
-                <small>{number(i)}</small>
+                <SystemMark index={i} />
                 {t["z" + i]}
-                <Icon name="arrow" size={18} />
               </button>
             ))}
           </div>
         </div>
         <div className="building">
           <div className="model">
-            <Photo
-              name="model"
-              wide
-              alt={t.illustration + " · " + t.building}
-            />
-            {pins.map(([x, y], i) => (
+            <div
+              className="buildingView"
+              style={{
+                transform:
+                  "translate(" +
+                  move(x) +
+                  "%," +
+                  move(y) +
+                  "%) scale(" +
+                  scale +
+                  ")",
+              }}
+            >
+              <Photo
+                name="model"
+                wide
+                alt={t.illustration + " · " + t.building}
+              />
+              <svg className="zones" aria-hidden="true" viewBox="0 0 1000 750">
+                {zones.map((points, i) => (
+                  <polygon
+                    key={i}
+                    points={points}
+                    opacity={i === focus ? 1 : 0}
+                  />
+                ))}
+              </svg>
+            </div>
+            {pins.map(([a, b], i) => (
               <button
                 key={i}
-                aria-label={number(i) + " " + t["z" + i]}
-                aria-pressed={i === focus}
-                onClick={() => select(i)}
                 className="pin"
-                style={{ left: x + "%", top: y + "%" }}
+                aria-label={t["z" + i]}
+                aria-pressed={focus === i}
+                onClick={() => toggle(i)}
+                style={{
+                  left: move(x) + a * scale + "%",
+                  top: move(y) + b * scale + "%",
+                }}
+                tabIndex={focus !== null && focus !== i ? -1 : 0}
+                hidden={focus !== null && focus !== i}
               >
-                {number(i)}
+                <Icon name={focus === i ? "minus" : "plus"} size={16} />
               </button>
             ))}
+            {focus !== null && (
+              <button className="overview" onClick={() => select(null)}>
+                {t.reset}
+              </button>
+            )}
           </div>
-          <div className="selection" aria-live="polite">
-            <div>
-              <h3>{t["c" + focus]}</h3>
-              {[4, 5].includes(focus) && <small>{t.empty}</small>}
-            </div>
-            <Link
-              href={
-                focus === 6
-                  ? items.find((p) => p.slug === "gunes-qirici-sistemleri").href
-                  : base + familyPath(focus)
-              }
-              style="text"
-            >
-              {focus === 6 ? t.product : t.category}
-            </Link>
+          <div aria-live="polite" className="selection">
+            {focus !== null ? (
+              <div key={focus}>
+                <span className="kicker">{t["z" + focus]}</span>
+                <h3>{t["c" + focus]}</h3>
+                {related.length === 0 && <small>{t.empty}</small>}
+                <div className="related">
+                  {related.map((p) => (
+                    <a href={p.href} key={p.id}>
+                      {p.label}
+                    </a>
+                  ))}
+                </div>
+                {focus !== 6 && (
+                  <Link style="text" href={base + familyPath(focus)}>
+                    {t.category}
+                  </Link>
+                )}
+              </div>
+            ) : (
+              <small>{t.caption}</small>
+            )}
           </div>
-          <small>{t.caption}</small>
         </div>
       </div>
     </section>
@@ -120,88 +175,153 @@ const parts = [
   [38, 34],
   [46, 70],
 ];
-export function Viewer({ image, labels, points = parts, diagram = false }) {
-  const { t } = useSite(),
+export function Viewer({ image, labels, points, diagram = false }) {
+  const { t, item } = useSite(),
     [i, choose] = useState(0),
-    [zoom, set] = useState(1);
+    [zoom, set] = useState(1),
+    [full, expand] = useState(false);
   const [x, y] = points[i];
+  const drag = useRef(),
+    stage = useRef(),
+    [pan, move] = useState([0, 0]);
+  function focus(n, z) {
+    choose(n);
+    set(z);
+    move([0, 0]);
+  }
+  useEffect(() => {
+    if (!full) return;
+    const dialog = stage.current;
+    const exit = () => expand(false);
+    dialog.addEventListener("cancel", exit);
+    dialog.showModal();
+    return () => {
+      dialog.removeEventListener("cancel", exit);
+      dialog.close();
+    };
+  }, [full]);
+  const Box = full ? "dialog" : "div";
   return (
-    <div className="viewer">
+    <Box
+      ref={stage}
+      className="viewer"
+      aria-label={full ? t.expand : undefined}
+    >
       <div className="viewport">
         <div
           className="zoomImage"
           style={{
-            transform: "scale(" + zoom + ")",
+            transform:
+              "translate(" + pan[0] + "%," + pan[1] + "%) scale(" + zoom + ")",
             transformOrigin: x + "% " + y + "%",
+            touchAction: zoom > 1 ? "none" : "auto",
+            cursor: zoom > 1 ? "grab" : "auto",
           }}
+          onPointerDown={(e) => {
+            if (zoom === 1) return;
+            e.currentTarget.setPointerCapture(e.pointerId);
+            drag.current = [e.clientX, e.clientY, ...pan];
+          }}
+          onPointerMove={(e) => {
+            if (!drag.current) return;
+            const [a, b, u, v] = drag.current;
+            const limit = (d, p) =>
+              Math.min((zoom - 1) * p, Math.max(d, (zoom - 1) * (p - 100)));
+            move([
+              limit(
+                u + ((e.clientX - a) * 100) / e.currentTarget.offsetWidth,
+                x,
+              ),
+              limit(
+                v + ((e.clientY - b) * 100) / e.currentTarget.offsetHeight,
+                y,
+              ),
+            ]);
+          }}
+          onPointerUp={() => (drag.current = null)}
+          onPointerCancel={() => (drag.current = null)}
+          onDragStart={(e) => e.preventDefault()}
         >
           {diagram ? (
             <Diagram />
           ) : (
-            <Photo name={image} alt={t.context} priority />
+            <Photo name={image} alt={item.label + " · " + t.render} priority />
           )}
         </div>
         {points.map(([a, b], n) => (
           <button
             key={n}
             className="pin"
-            style={{ left: a + "%", top: b + "%" }}
-            hidden={zoom > 1 && i !== n}
-            onClick={() => choose(n)}
-            aria-label={number(n) + " " + labels[n]}
+            style={{ left: a + pan[0] + "%", top: b + pan[1] + "%" }}
+            hidden={zoom > 1 && (i !== n || pan[0] !== 0 || pan[1] !== 0)}
+            onClick={() => focus(n, 2)}
+            aria-label={labels[n]}
             aria-pressed={i === n}
           >
-            {number(n)}
+            <Icon name="plus" size={16} />
           </button>
         ))}
+        <button className="overview" onClick={() => expand(!full)}>
+          {full ? t.close : t.expand}
+        </button>
         <div className="zoom">
           <button
             aria-label={t.out}
             disabled={zoom === 1}
-            onClick={() => set(zoom - 0.5)}
+            onClick={() => focus(i, zoom - 0.5)}
           >
             <Icon name="minus" />
           </button>
           <button
             aria-label={zoom * 100 + "% · " + t.reset}
-            onClick={() => set(1)}
+            onClick={() => focus(0, 1)}
           >
             {zoom * 100}%
           </button>
           <button
             aria-label={t.zoom}
             disabled={zoom >= 3}
-            onClick={() => set(zoom + 0.5)}
+            onClick={() => focus(i, zoom + 0.5)}
           >
             <Icon name="plus" />
           </button>
         </div>
       </div>
-      <small>{diagram ? t.schematic : t.context}</small>
+      <small>{diagram ? t.schematic : t.render}</small>
       <div className="parts">
         {labels.map((l, n) => (
-          <button key={n} aria-pressed={i === n} onClick={() => choose(n)}>
-            {number(n)} · {l}
+          <button key={n} aria-pressed={i === n} onClick={() => focus(n, 2)}>
+            {l}
           </button>
         ))}
       </div>
-      <div aria-live="polite">{diagram && <p>{t["desc" + i]}</p>}</div>
-    </div>
+      {diagram && (
+        <div aria-live="polite">
+          <p>{t["desc" + i]}</p>
+        </div>
+      )}
+    </Box>
   );
 }
 export function Anatomy() {
-  const { t, base } = useSite();
+  const { t, base, item } = useSite();
   return (
     <section className="pale">
-      <div className="wrap section split">
+      <div className="wrap section split anatomy">
         <div>
           <h2>{t.anatomy}</h2>
-          <p>{t.schematic}</p>
-          <Link style="text" href={base + familyPath(0)}>
-            {t.c0}
+          <p>{t.modelNote}</p>
+          <Link style="text" href={base + familyPath(item?.family ?? 0)}>
+            {item?.family === 2 ? t.c2 : t.c0}
           </Link>
         </div>
-        <Viewer diagram labels={parts.map((_, i) => t["part" + i])} />
+        <Lab>
+          <Viewer
+            diagram
+            labels={parts.map((_, i) => t["part" + i])}
+            points={parts}
+          />
+        </Lab>
       </div>
     </section>
   );

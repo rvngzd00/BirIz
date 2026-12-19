@@ -72,3 +72,48 @@ test("69 detail pages have exact locale redirects and IDs", () => {
       assert(!html.includes('"offers"'));
     }
 });
+
+test("every catalogue illustration has a source and matching main and thumbnail assets", () => {
+  const manifest = JSON.parse(read("assets/profile-sources.json"));
+  assert.equal(manifest.length, 23);
+  for (const p of products) {
+    const original = manifest.find((entry) => entry.slug === p.slug);
+    assert.match(original.src, /^https:\/\/biriz\.az\/storage\//);
+    assert.equal(original.sha256.length, 64);
+    for (const variant of ["", "-thumb"]) {
+      assert(
+        fs.statSync("dist/media/" + p.slug + variant + ".webp").size > 1000,
+      );
+    }
+    const source = evidence.find((row) => row.id === p.id);
+    if (/^(es-45|bg-50|bg50-steel|bk-77)/.test(p.slug))
+      assert.deepEqual(p.observations, {});
+    for (const [key, value] of Object.entries(p.observations)) {
+      assert.doesNotMatch(key, /Uf|performance|weight/);
+      if (key === "opening")
+        assert(
+          source.specifications.type || source.specifications.opening_options,
+        );
+      else
+        assert.equal(
+          source.specifications[key].replaceAll(" or ", " / ") + " mm",
+          value,
+        );
+    }
+  }
+});
+
+test("locale keys and values are complete", () => {
+  const lines = read("src/copy.js").split("\x60")[1].trim().split("\n");
+  const seen = new Set();
+  for (const line of lines) {
+    const [key, ...values] = line.split("|");
+    assert(!seen.has(key), key);
+    assert.equal(values.length, 3, key);
+    assert(
+      values.every((value) => value.trim().length),
+      key,
+    );
+    seen.add(key);
+  }
+});

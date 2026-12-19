@@ -102,11 +102,11 @@ if (!process.argv.includes("--touch")) {
   await page.keyboard.press("Tab");
   assert(await $(".skip").evaluate((el) => el.matches(":focus-visible")));
   await page.keyboard.press("Enter");
-  await click(".controls button:last-of-type");
+  await click(".controls button:nth-child(2)");
   assert.match(await $(".sceneLink").innerText(), /Curtain wall/);
   await page.keyboard.press("ArrowRight");
   assert.match(await $(".sceneLink").innerText(), /Office partitions/);
-  await click(".controls button:last-of-type");
+  await click(".controls button:nth-child(2)");
   await click("[data-trigger=families]");
   assert.equal(await $(".mega a").count(), 6);
   await page.keyboard.press("Escape");
@@ -134,32 +134,50 @@ if (!process.argv.includes("--touch")) {
   await click(".filters button");
   await click(".rows li input");
   await click(".rows li:nth-child(2) input");
-  assert.equal(await $("tbody tr").count(), 2);
+  await click(".tray .gold");
+  assert((await $("tbody tr").count()) > 6);
+  assert.match(await $("tbody").innerText(), /66 mm/);
+  assert.match(await $("tbody").innerText(), /56 mm/);
+  await page.keyboard.press("Escape");
   await click(".rows li:nth-child(3) input");
   assert.equal(await $(".rows input:disabled").count(), 20);
   await page.reload();
-  await page.waitForSelector("tbody");
+  await page.waitForSelector(".tray");
   assert.equal(await $(".rows input:checked").count(), 3);
   await click(".rows li a");
   await click(".zoom button:last-child");
-  assert.match(await $(".zoom").innerText(), /150%/);
-  assert.equal(await $(".pin:visible").count(), 1);
-  await click(".parts button:last-child");
+  assert.match(await $(".product .zoom").innerText(), /150%/);
+  assert.equal(await $(".product .pin:visible").count(), 1);
+  await click(".product .parts button:last-child");
   await click(".product .split a.button");
   await page.waitForURL("**/contact?product=*");
   await click("[data-trigger=languages]");
   await click(".langs a[lang=az]");
   await page.waitForURL("**/az/contact?product=*");
-  await page.waitForFunction(
-    () => document.querySelectorAll("select")[1].value === "hinged-bm-83",
-  );
-  await click("form button");
+  await click(".advance");
   assert(await $("form").evaluate((f) => !f.checkValidity()));
-  for (const el of await $("form input,textarea").all())
-    await el.fill("QA sample");
+  await click('input[value="residential"]');
+  await click(".advance");
+  assert.equal(await $("select[name=product]").inputValue(), "hinged-bm-83");
+  await click(".advance");
+  await $("input[name=width]").fill("-1");
+  await $("textarea").fill("QA sample");
+  await click(".advance");
+  assert(await $("form").evaluate((f) => !f.checkValidity()));
+  await $("input[name=width]").fill("1400");
+  await click(".advance");
+  await $("input[name=name]").fill("QA sample");
+  await $("input[name=method]").fill("not valid");
+  await click(".advance");
+  assert(await $("#validation").innerText());
+  await $("input[name=method]").fill("qa@example.test");
+  await click(".advance");
+  const mail = new URL(await $("form a").first().getAttribute("href"));
+  assert.equal(mail.protocol, "mailto:");
+  assert.match(mail.searchParams.get("body"), /1400/);
   await page.context().setOffline(true);
   const downloading = page.waitForEvent("download");
-  await click("form button");
+  await click("fieldset button");
   const file = await downloading;
   assert.match(fs.readFileSync(await file.path(), "utf8"), /hinged-bm-83/);
   await page.context().setOffline(false);
@@ -169,13 +187,17 @@ if (!process.argv.includes("--touch")) {
     await page.keyboard.press("Space");
     assert.equal(await btn.getAttribute("aria-pressed"), "true");
   }
-  assert.match(await $(".selection a").getAttribute("href"), /gunes/);
-  for (const btn of await $(".model button").all()) {
+  assert.match(await $(".selection a").first().getAttribute("href"), /gunes/);
+  await click(".model .overview");
+  for (const btn of await $(".model .pin").all()) {
     await btn.click();
     assert.equal(await btn.getAttribute("aria-pressed"), "true");
+    await click(".model .overview");
   }
   await page.goto("/en/technical");
-  for (const btn of await $(".parts button").all()) {
+  await click(".launch");
+  await $(".anatomy [role=alert]").waitFor();
+  for (const btn of await $(".anatomy .parts button").all()) {
     await btn.click();
     assert.equal(await btn.getAttribute("aria-pressed"), "true");
   }
@@ -235,9 +257,9 @@ if (!process.argv.includes("--touch")) {
     ]),
   );
   const fail = await browser.newPage({ baseURL: base });
-  await fail.route("**/media/family0.webp", (r) => r.fulfill({ status: 500 }));
+  await fail.route("**/media/bm-83.webp", (r) => r.fulfill({ status: 500 }));
   await fail.goto("/en/products/hinged-systems/bm-83");
-  await fail.getByText("Image unavailable").waitFor({ timeout: 3000 });
+  await fail.getByText("Image unavailable").first().waitFor({ timeout: 3000 });
   assert(await fail.locator("dl").isVisible());
   await browser.close();
 }
@@ -254,12 +276,21 @@ for (const engine of process.argv.includes("--firefox")
     const p = await other.newPage(config);
     p.on("pageerror", (e) => errors.push(e.message));
     await p.goto("/az");
-    await p.locator(".controls button").last().tap({ timeout: 5000 });
+    await p.locator(".controls button").nth(1).tap({ timeout: 5000 });
     assert.match(await p.locator(".sceneLink").innerText(), /fasad/i);
     await p.locator(".hamburger").tap();
     await p.locator(".mega a").first().tap({ timeout: 3500 });
     await p.waitForURL("**/hinged-systems", { timeout: 4500 });
-    console.log(engine.name(), "touch menu, carousel and category passed");
+    await p.locator("[data-trigger=languages]").tap({ timeout: 4000 });
+    await p.locator('.langs a[lang="en"]').tap({ timeout: 4000 });
+    await p.waitForURL("**/en/products/hinged-systems", { timeout: 4500 });
+    await p.locator(".rows a").first().tap({ timeout: 4000 });
+    await p.locator(".product .pin").last().tap({ timeout: 4000 });
+    assert.match(await p.locator(".product .zoom").innerText(), /200%/);
+    console.log(
+      engine.name(),
+      "touch menu, carousel, locale, category and product zoom passed",
+    );
   } finally {
     await other.close();
   }

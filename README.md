@@ -1,8 +1,8 @@
 # BİRİZ website preview
 
-Start with [the implementation report](REPORT.md) and [the acceptance checklist](IMPLEMENTATION.md). The development pack below records the original baseline. The new implementation lives in `src/`, `scripts/`, `public/` and `server.js`.
+Start with the [current transformation and QA report](TRANSFORMATION.md). The [initial report](REPORT.md) and [original checklist](IMPLEMENTATION.md) describe the preceding version. The development pack below records the original baseline. The new implementation lives in `src/`, `scripts/`, `public/` and `server.js`.
 
-Use Node 22.23 or compatible. Run `npm ci`, then `npm run dev` for a static build and local preview at http://127.0.0.1:4173/az. Rebuild after source changes. The default preview has no remote dependencies. For separate verification use `npm run build`, `npm test`, then `npm start` and run `npm run qa` in another terminal. Browser checks require Playwright Chromium and WebKit installed. Screenshots go to `qa-output/`. Optional Firefox checks run via `npm run qa -- --touch --firefox`.
+Use Node 22.23 or compatible. Run `npm ci`, then `npm run dev` for a static build and local preview at http://127.0.0.1:4173/az. Rebuild after source changes. The default preview has no remote dependencies. For separate verification use `npm run build`, `npm test`, then `npm start` and run `npm run qa` and `npm run qa:experience` in another terminal. Browser checks require Playwright Chromium and WebKit installed. Screenshots go to `qa-output/`. Optional Firefox checks run via `npm run qa -- --touch --firefox`.
 
 The server only serves known pages and build assets. It binds to loopback. Keep the root research and audit directories private. Serving the repository or a bare static folder would bypass the routing and status policy. No deployment took place.
 
@@ -52,3 +52,9 @@ This research environment could inspect the listed image URLs but could not down
 ## Limitations
 
 This is a best-effort public-site audit, not a server-side crawl, authenticated CMS export, backend source-code audit, legal review or manufacturer certification review. Product coverage is 23 baseline records; some source pages were incomplete or contradictory. No original logo file, site source bundle, media binary, backend credential, API endpoint or original 3D/CAD model was verified or retrieved.
+
+## Vercel preview
+
+The repository's vercel.json runs `npm run build:vercel`. Keep the project root at the repository root, with framework Other and no dashboard build or output overrides. The build generates the static Build Output API v3 package in .vercel/output and checks its route rules locally. Use `npm run package:vercel` to regenerate the standalone qa-output/biriz-vercel.zip. Extract it and use the folder containing vercel.json as the Vercel project root. This snapshot contains only the static preview and routing configuration.
+
+The original hosting workflow remains `npm run build` then `npm start`. The Node server is excluded from the static preview. No quote submission endpoint is enabled in either version.

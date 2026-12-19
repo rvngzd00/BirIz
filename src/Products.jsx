@@ -1,23 +1,45 @@
 import React, { useState, useEffect, useRef } from "react";
-import { useSite, Link, Icon } from "./shared";
+import { useSite, Link, Icon, Photo, SystemMark } from "./shared";
 import { families, familyPath } from "./routes";
-import { Viewer } from "./Explore";
+import { Viewer, Anatomy } from "./Explore";
 const zone = (p) => (p.slug === "gunes-qirici-sistemleri" ? 6 : p.family);
-const fact = (p, k, t) => (p.facts[k] === true ? t[k + "Value"] : p.facts[k]);
+const specs = (p) => ({ ...p.observations, ...p.facts });
+function fact(p, k, t) {
+  const v = specs(p)[k];
+  return v === true
+    ? t[k + "Value"]
+    : k === "opening" && v
+      ? t[v]
+      : v || t.noData;
+}
+function Thumb({ p }) {
+  return (
+    <span className="thumb">
+      <Photo name={p.slug + "-thumb"} alt="" />
+    </span>
+  );
+}
 export function Products({ items, selected, toggle }) {
   const { t } = useSite();
   return (
     <ul className="rows">
       {items.map((p) => {
-        const key = Object.keys(p.facts)[0],
-          checked = selected?.includes(p);
+        const checked = selected?.includes(p);
+        const key = Object.keys(specs(p))[0];
         return (
           <li key={p.id}>
             <a href={p.href}>
-              <strong>{p.label}</strong>
-              <span>{t["c" + p.family]}</span>
-              <span>{key ? t[key] + " · " + fact(p, key, t) : t.noSpec}</span>
-              <Icon name="up" />
+              <Thumb p={p} />
+              <div className="identity">
+                <small>{t["c" + p.family]}</small>
+                <strong>{p.label}</strong>
+                {key && (
+                  <span>
+                    {t[key]} · {fact(p, key, t)}
+                  </span>
+                )}
+              </div>
+              <div className="rowCopy">{t[p.id]}</div>
             </a>
             {toggle && (
               <label>
@@ -38,64 +60,100 @@ export function Products({ items, selected, toggle }) {
   );
 }
 function Compare({ selected, toggle }) {
-  const { t } = useSite();
-  const common = selected[0].approved.filter((k) =>
-    selected.every((p) => p.approved.includes(k) && p.facts[k]),
-  );
+  const { t } = useSite(),
+    ref = useRef();
+  const keys = [...new Set(selected.flatMap((p) => Object.keys(specs(p))))];
   return (
-    <section className="comparison">
-      <h2>{t.comparison}</h2>
-      <div className="parts">
-        {selected.map((p) => (
-          <button key={p.id} onClick={() => toggle(p)}>
-            {p.label}
-            <Icon name="close" size={16} />
-          </button>
-        ))}
+    <>
+      <div className="tray">
+        <div>
+          {selected.map((p) => (
+            <button
+              key={p.id}
+              onClick={() => toggle(p)}
+              aria-label={t.close + " " + p.label}
+            >
+              {p.label}
+              <Icon name="close" size={16} />
+            </button>
+          ))}
+        </div>
+        <button className="button gold" onClick={() => ref.current.showModal()}>
+          {t.compare} · {selected.length}/3
+        </button>
       </div>
-      {selected.length === 1 ? (
-        <p>{t.choose}</p>
-      ) : (
-        <>
-          <div
-            className="table"
-            tabIndex={0}
-            role="region"
-            aria-label={t.comparison}
-          >
-            <table>
-              <thead>
-                <tr>
-                  <th>{t.product}</th>
-                  {selected.map((p) => (
-                    <th key={p.id}>
-                      <a href={p.href}>{p.label}</a>
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {["category", "applications", ...common].map((k) => (
-                  <tr key={k}>
-                    <th scope="row">{t[k]}</th>
-                    {selected.map((p) => (
-                      <td key={p.id}>
-                        {k === "category"
-                          ? t["c" + p.family]
-                          : k === "applications"
-                            ? t["z" + zone(p)]
-                            : fact(p, k, t)}
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+      <dialog
+        ref={ref}
+        className="comparison"
+        aria-labelledby="compareTitle"
+        onClick={(e) => {
+          if (e.target === ref.current) ref.current.close();
+        }}
+      >
+        <div>
+          <div className="heading">
+            <h2 id="compareTitle">{t.comparison}</h2>
+            <button aria-label={t.close} onClick={() => ref.current.close()}>
+              <Icon name="close" />
+            </button>
           </div>
-          {!common.length && <p>{t.unverified}</p>}
-        </>
-      )}
-    </section>
+          {selected.length === 1 ? (
+            <p>{t.choose}</p>
+          ) : (
+            <>
+              <p>{t.source}</p>
+              <div
+                className="table"
+                tabIndex={0}
+                role="region"
+                aria-label={t.comparison}
+              >
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">{t.product}</th>
+                      {selected.map((p) => (
+                        <th key={p.id} scope="col">
+                          <a href={p.href}>
+                            <Thumb p={p} />
+                            {p.label}
+                          </a>
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {["category", "applications", ...keys].map((k) => (
+                      <tr key={k}>
+                        <th scope="row">{t[k]}</th>
+                        {selected.map((p) => (
+                          <td key={p.id}>
+                            {k === "category"
+                              ? t["c" + p.family]
+                              : k === "applications"
+                                ? t["z" + zone(p)]
+                                : fact(p, k, t)}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              {!keys.length && <p>{t.unverified}</p>}
+            </>
+          )}
+          <div className="parts">
+            {selected.map((p) => (
+              <button key={p.id} onClick={() => toggle(p)}>
+                {p.label}
+                <Icon name="close" size={16} />
+              </button>
+            ))}
+          </div>
+        </div>
+      </dialog>
+    </>
   );
 }
 const norm = (s) =>
@@ -118,8 +176,13 @@ export function Catalogue() {
     search(params.get("q") || "");
     const category = families.indexOf(params.get("family"));
     if (family === -1) filter(category);
-    const ids = params.getAll("compare");
-    set(items.filter((p) => ids.includes(p.id)).slice(0, 3));
+    const ids = [...new Set(params.getAll("compare"))];
+    set(
+      ids
+        .map((id) => items.find((p) => p.id === id))
+        .filter(Boolean)
+        .slice(0, 3),
+    );
     const z = Number(params.get("zone") ?? -1);
     if (
       Number.isInteger(z) &&
@@ -175,6 +238,18 @@ export function Catalogue() {
   }
   return (
     <div className="wrap catalog">
+      <div className="rail">
+        {families.map((key, i) => (
+          <button
+            key={key}
+            aria-pressed={i === group}
+            onClick={() => apply(i === group ? -1 : i)}
+          >
+            <SystemMark index={i} />
+            {t["c" + i]}
+          </button>
+        ))}
+      </div>
       <div className="filters">
         <label>
           {t.search}
@@ -218,7 +293,10 @@ export function Catalogue() {
               onClick={() => {
                 const n = i === 6 ? 1 : i;
                 if (family !== -1 && family !== n) {
-                  location.assign(base + familyPath(n) + ("?zone=" + i));
+                  const params = new URLSearchParams(location.search);
+                  params.delete("q");
+                  params.set("zone", i);
+                  location.assign(base + familyPath(n) + "?" + params);
                   return;
                 }
                 guide(i);
@@ -262,85 +340,145 @@ export function Catalogue() {
     </div>
   );
 }
-const views = [
-  [
-    [
-      [35, 45],
-      [63, 68],
-      [81, 26],
-    ],
-    ["part0", "part1", "part2"],
+// Normalised image coordinates for each legacy render, independent of CAD dimensions.
+const points = {
+  "bm-83": [
+    [28, 53],
+    [74, 68],
   ],
-  [
-    [
-      [54, 52],
-      [72, 58],
-    ],
-    ["c1", "part2"],
+  "bm-72": [
+    [28, 53],
+    [74, 75],
   ],
-  [
-    [
-      [53, 61],
-      [32, 50],
-    ],
-    ["z2", "part2"],
+  "bm-66": [
+    [29, 52],
+    [77, 68],
   ],
-  [
-    [
-      [67, 45],
-      [46, 50],
-    ],
-    ["c3", "part2"],
+  "bm-55": [
+    [29, 52],
+    [77, 68],
   ],
-];
+  "bm-60": [
+    [29, 52],
+    [77, 78],
+  ],
+  "es-45-ey-45": [
+    [32, 53],
+    [76, 68],
+  ],
+  "v-60": [
+    [30, 50],
+    [74, 67],
+  ],
+  "smartness-37": [
+    [34, 54],
+    [74, 67],
+  ],
+  "gunes-qirici-sistemleri": [
+    [26, 51],
+    [45, 21],
+  ],
+  "bk-77": [
+    [25, 52],
+    [61, 69],
+  ],
+  "bs-66": [
+    [36, 52],
+    [76, 63],
+  ],
+  "s-4000": [
+    [33, 56],
+    [77, 68],
+  ],
+  "maestro-60": [
+    [49, 52],
+    [66, 72],
+  ],
+  "maestro-89": [
+    [38, 66],
+    [74, 71],
+  ],
+  "maestro-120": [
+    [43, 55],
+    [79, 76],
+  ],
+  bob: [
+    [49, 48],
+    [50, 21],
+  ],
+  bpk: [
+    [42, 46],
+    [45, 17],
+  ],
+  bzb: [
+    [35, 57],
+    [78, 78],
+  ],
+};
 export function Product() {
   const { item: p, t, base, items } = useSite();
-  const [points, keys] = views[p.family];
+  const keys = ["joint", "detail"];
   return (
-    <div className="wrap product">
-      <div className="split">
-        <Viewer
-          image={"family" + p.family}
-          points={points}
-          labels={keys.map((k) => t[k])}
-        />
-        <div>
-          <h2>{t.spec}</h2>
-          <p>{t[p.id]}</p>
-          <p>
-            {t["c" + p.family]} · {t["z" + zone(p)]}
-          </p>
-          {Object.keys(p.facts).length ? (
-            <>
-              <dl>
-                {Object.keys(p.facts).map((k) => (
-                  <div key={k}>
-                    <dt>{t[k]}</dt>
-                    <dd>{fact(p, k, t)}</dd>
-                  </div>
-                ))}
-              </dl>
-              <small>{t.source}</small>
-            </>
-          ) : (
-            <p>{t.noSpec}</p>
-          )}
-          <p>{t.noDocs}</p>
-          <Link href={base + "/contact?product=" + p.id}>{t.quote}</Link>
+    <>
+      <div className="wrap product">
+        <div className="split">
+          <Viewer
+            image={p.slug}
+            points={
+              points[p.slug] || [
+                [44, 49],
+                [68, 52],
+              ]
+            }
+            labels={keys.map((k) => t[k])}
+          />
           <div>
-            <Link href={base + "/technical"} style="text">
-              {t.technical}
+            <h2>{t.spec}</h2>
+            <p>{t[p.id]}</p>
+            <p>
+              {t["c" + p.family]} · {t["z" + zone(p)]}
+            </p>
+            {Object.keys(specs(p)).length ? (
+              <>
+                <dl>
+                  {Object.keys(specs(p)).map((k) => (
+                    <div key={k}>
+                      <dt>{t[k]}</dt>
+                      <dd>{fact(p, k, t)}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <small>{t.source}</small>
+              </>
+            ) : (
+              <p>{t.noSpec}</p>
+            )}
+            <small>{t.noDocs}</small>
+            <Link
+              style="gold"
+              icon="brief"
+              href={base + "/contact?product=" + p.id}
+            >
+              {t.quote}
             </Link>
+            <div>
+              <Link href={base + "/technical"} style="text">
+                {t.technical}
+              </Link>
+            </div>
           </div>
         </div>
       </div>
-      <section className="section">
-        <h2>{t.related}</h2>
-        <Products
-          items={items.filter((v) => v.family === p.family && p !== v)}
-        />
-        <small>{t.source}</small>
-      </section>
-    </div>
+      {(p.family === 0 || p.slug === "s-4000") && <Anatomy />}
+      <div className="wrap product">
+        <section className="section">
+          <h2>{t.related}</h2>
+          <Products
+            items={items.filter((v) => v.family === p.family && p !== v)}
+          />
+          <small>{t.source}</small>
+        </section>
+      </div>
+    </>
   );
 }

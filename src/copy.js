@@ -24,6 +24,22 @@ sliding-maestro60|Maestro 60 kataloqda qatlanan sistem kimi təsvir edilir. Sor�
 office-bob|BOB ofis arakəsməsi üçün tək və ya ikiqat şüşələnmə variantını dəqiqləşdirin.|For BOB office partitions, specify whether you are considering single or double glazing.|Для офисных перегородок BOB укажите предпочтительный вариант остекления — одинарное или двойное.
 office-bpk|BPK üçün şüşə və ya alternativ panel seçimini sorğuda qeyd edin.|For BPK, indicate whether you are considering glass or a different infill panel.|Для BPK уточните, планируете ли вы использовать стекло или другую панель.
 office-bzb|BZB daxili qapı və arakəsmələr qrupuna aiddir. Şüşə qalınlığını seçilmiş variant üzrə dəqiqləşdirin.|BZB is listed for interior doors and partitions. Confirm the glazing thickness for your variant.|BZB указана для внутренних дверей и перегородок. Уточните толщину остекления для выбранного варианта.
+topic2|Memarlıq həlləri|Architectural solutions|Архитектурные решения
+topic1|Fasad texnologiyaları|Façade technology|Фасадные технологии
+topic3|Daxili məkanlar|Interiors|Интерьеры
+topic0|Profilin quruluşu|Profile design|Конструкция профиля
+headline1|Şüşə fasad~sistemləri|Glazed façade~systems|Стеклянные~фасады
+headline3|Ofis üçün şüşə~arakəsmələr|Glass partitions~for offices|Офисные~перегородки
+headline0|Menteşəli pəncərə~və qapılar|Hinged windows~and doors|Распашные окна~и двери
+lead1|Panel və asma fasad sistemlərini profilin görünən eninə görə müqayisə edin.|Compare panel and curtain wall systems by visible profile width.|Сравните модульные и навесные фасады по видимой ширине профиля.
+lead3|İşığı qoruyaraq iş və görüş sahələrini şüşə ilə ayırın.|Separate workspaces and meeting rooms while keeping natural light in view.|Разделяйте рабочие зоны и переговорные, сохраняя естественный свет.
+lead0|BM seriyasında çərçivə, qanad və şüşənin birləşməsini yaxından araşdırın.|Inspect how the frame, sash and glass meet in the BM series.|Изучите соединение рамы, створки и стекла в серии BM.
+tab2|Sürmə sistemlər|Sliding systems|Раздвижные системы
+tab1|Şüşə fasadlar|Glazed façades|Фасады
+tab3|Ofis arakəsmələri|Office partitions|Перегородки
+tab0|Pəncərə və qapılar|Windows & doors|Окна и двери
+play|Slaydları başlat|Play slides|Запустить слайды
+pause|Fasilə|Pause|Пауза
 home|Ana səhifə|Home|Главная
 products|Məhsullar|Products|Продукция
 systems|Sistemlərimiz|Our systems|Наши системы
@@ -35,6 +51,12 @@ privacy|Məxfilik siyasəti|Privacy policy|Политика конфиденци
 terms|İstifadə şərtləri|Terms of use|Условия использования
 insights|Məqalələr|Insights|Статьи
 faq|Tez-tez verilən suallar|FAQ|Частые вопросы
+qCompare|Sistemləri necə müqayisə edə bilərəm?|How can I compare systems?|Как сравнить системы?
+aCompare|Kataloqda iki və ya üç məhsul seçin. Müqayisə düyməsi ilə ölçüləri yanaşı açın.|Select two or three products in the catalogue. Open Compare to view their dimensions side by side.|Выберите два или три изделия в каталоге и нажмите «Сравнить», чтобы увидеть размеры рядом.
+qDrawing|3D model konkret məhsula aiddirmi?|Does the 3D model show a specific product?|Соответствует ли 3D-модель конкретному изделию?
+qSend|Sorğunu necə göndərim?|How do I send an enquiry?|Как отправить запрос?
+qData|Ölçüləri necə dəqiqləşdirim?|How do I confirm dimensions?|Как уточнить размеры?
+aData|Məhsulun kodunu, açılışın enini və hündürlüyünü sorğuya əlavə edin. Kataloqdakı rəqəmləri layihə üçün ayrıca dəqiqləşdirin.|Include the product code, opening width and height in your enquiry. Confirm catalogue dimensions for your specific project.|Укажите код изделия, ширину и высоту проёма в запросе. Уточните размеры для вашего проекта.
 pending|Bu bölmə üçün təsdiqlənmiş məzmun hələ yoxdur.|No approved content is available for this section yet.|Утверждённых материалов для этого раздела пока нет.
 draft|İlkin versiya · Məzmun təsdiq gözləyir|Preview · Content pending approval|Предпросмотр · Материалы на согласовании
 skip|Məzmuna keç|Skip to content|Перейти к содержанию
@@ -43,8 +65,13 @@ lang|Dil|Language|Язык
 quote|Təklif al|Request a quote|Запросить цену
 explore|Sistemləri kəşf et|Explore systems|Смотреть системы
 all|Bütün məhsullar|All products|Вся продукция
-hero|Memarlıq üçün~alüminium sistemləri|Aluminium systems~for architecture|Алюминиевые системы~для архитектуры
-intro|Pəncərə, qapı, fasad və ofis arakəsmələri üçün alüminium həllərini kəşf edin.|Explore aluminium solutions for windows, doors, façades and office partitions.|Откройте для себя решения для окон, дверей, фасадов и офисных перегородок.
+hero|Alüminium və şüşə~sistemləri|Aluminium and glass~systems|Системы из стекла~и алюминия
+intro|Müasir memarlıq üçün pəncərə, qapı, fasad və ofis arakəsmələri.|Explore aluminium solutions for windows, doors, façades and office partitions.|Откройте для себя решения для окон, дверей, фасадов и офисных перегородок.
+partners|Tərəfdaşlarımız|Our partners|Партнёры
+reviews|Müştəri rəyləri|Customer reviews|Отзывы клиентов
+experience|9 illik təcrübə|Nine years of experience|Девять лет опыта
+expertise|BİRİZ alüminium və şüşə fasadlar üzrə ixtisaslaşır. Fasadın ritmini profilin eni, daxili məkanın istifadəsini isə qapı və pəncərələrin açılma üsulu müəyyən edir.|BİRİZ specialises in aluminium and glass façades. Profile widths set the rhythm of a façade. The way doors and windows open shapes how the rooms inside can be used.|BİRİZ специализируется на фасадах из алюминия и стекла. Ширина профиля задаёт ритм фасада, а способ открывания окон и дверей влияет на планировку помещения.
+directions|Marşrut|Get directions|Маршрут
 story|BİRİZ kataloqunda menteşəli və sürmə sistemlər, asma fasadlar və ofis arakəsmələri yer alır.|The BİRİZ catalogue covers hinged and sliding systems, curtain walls and office partitions.|В каталоге BİRİZ представлены распашные и раздвижные системы, навесные фасады и офисные перегородки.
 prev|Əvvəlki görüntü|Previous image|Предыдущее изображение
 next|Növbəti görüntü|Next image|Следующее изображение
@@ -86,6 +113,21 @@ spec|Texniki məlumat|Technical details|Технические данные
 source|Kataloq məlumatı təsdiq gözləyir. Layihə üçün ölçüləri dəqiqləşdirin.|Catalogue data is pending review. Confirm dimensions before specifying.|Данные каталога проходят проверку. Уточните размеры для проекта.
 noSpec|Texniki məlumatlar dəqiqləşdirilir.|Technical details are under review.|Характеристики уточняются.
 noDocs|Təsdiqlənmiş sənəd hələ yoxdur.|No approved documents are available yet.|Утверждённых документов пока нет.
+max_glass_thickness_mm|Maksimum şüşə qalınlığı|Maximum glass thickness|Максимальная толщина стекла
+mullion_transom_depth_mm|Dikmə və tirin dərinliyi|Mullion and transom depth|Глубина стойки и ригеля
+mullion_profile_range_mm|Dikmə profili|Mullion profile|Профиль стойки
+profile_width_mm|Profilin eni|Profile width|Ширина профиля
+blade_sizes_mm|Lamel ölçüləri|Blade sizes|Размеры ламелей
+opening|Açılma üsulu|Opening type|Тип открывания
+inOut|İçəri və ya çölə|Inward or outward|Внутрь или наружу
+liftSlide|Qaldırılıb sürüşdürülən|Lift and slide|Подъёмно-сдвижной
+folding|Qatlanan|Folding|Складной
+noData|Məlumat yoxdur|Not listed|Нет данных
+render|Kataloq təsviri|Catalogue illustration|Изображение из каталога
+close|Bağla|Close|Закрыть
+expand|Tam ekran|Full screen|Во весь экран
+detail|Profil detalı|Profile detail|Деталь профиля
+joint|Birləşmə|Joint|Соединение
 frame_depth_mm|Çərçivə dərinliyi|Frame depth|Глубина рамы
 double|Çərçivə dərinliyi (iki relsli)|Frame depth (double track)|Глубина рамы (два рельса)
 sash_depth_mm|Qanad dərinliyi|Sash depth|Глубина створки
@@ -99,6 +141,20 @@ trim|Haşiyə|Trim|Наличник
 trimValue|Teleskopik, tənzimlənən|Telescopic, adjustable|Телескопический, регулируемый
 blades|Lamellər|Blades|Ламели
 bladesValue|Sabit və ya tənzimlənən bucaq|Fixed or adjustable angle|Фиксированный или регулируемый угол
+modelNote|Pəncərənin hissələrini şərti 3D modeldə araşdırın. Model miqyassızdır və konkret məhsulun texniki çertyoju deyil.|Explore how a window fits together in an illustrative 3D model. It is not to scale and does not represent a specific product.|Изучите устройство окна на условной 3D-модели. Это не чертёж конкретного изделия, масштаб не соблюдён.
+launch|3D modeli aç|Explore in 3D|Открыть в 3D
+loading|Yüklənir…|Loading…|Загрузка…
+failed|3D görünüş əlçatan deyil. Kəsik sxemindən istifadə edin.|3D unavailable. Use the section diagram below.|3D недоступно. Используйте схему разреза.
+sectionView|Kəsik|Section|Разрез
+openView|Menteşəli|Hinged|Распашное
+explode|Hissələrə ayır|Explode|Разобрать
+assemble|Birləşdir|Assemble|Собрать
+operate|Qanadı aç|Open sash|Открыть створку
+shut|Qanadı bağla|Close sash|Закрыть створку
+front|Öndən|Front|Спереди
+angle|Bucaqdan|Perspective|В перспективе
+spin|Döndər|Rotate|Вращать
+drag|Döndərmək üçün sürüşdürün|Drag to rotate|Перетащите для вращения
 anatomy|Pəncərənin quruluşu|Window anatomy|Устройство окна
 schematic|Şərti kəsik · Miqyassız|Illustrative section · Not to scale|Условный разрез · Без масштаба
 part0|Çərçivə|Frame|Рама
@@ -117,7 +173,23 @@ context|Tətbiq illüstrasiyası · Məhsul çertyoju deyil|Application illustra
 missing|Şəkil əlçatan deyil|Image unavailable|Изображение недоступно
 project|Layihəniz üçün təklif|A quote for your project|Расчёт для вашего проекта
 brief|Sorğu hazırla|Prepare enquiry|Подготовить запрос
-notice|Onlayn göndəriş hazırda mümkün deyil. Sorğunu cihazınızda mətn faylı kimi saxlayın. Məlumatlarınız BİRİZ-ə göndərilmir.|Online delivery is unavailable. Save your enquiry as a text file on your device. No information is sent to BİRİZ.|Отправка онлайн недоступна. Сохраните запрос как текстовый файл на устройстве. Данные не отправляются в BİRİZ.
+notice|Sorğunu yoxladıqdan sonra e-poçt tətbiqinizdə göndərin və ya fayl kimi saxlayın. Sayt məlumatları avtomatik göndərmir.|Review your enquiry, then send it in your email app or save it as a file. This site does not send your details automatically.|Проверьте запрос и отправьте его из почтового приложения или сохраните в файл. Сайт не отправляет ваши данные автоматически.
+residential|Yaşayış evi|Residential|Жилой дом
+commercial|Kommersiya obyekti|Commercial|Коммерческий объект
+office|Ofis|Office|Офис
+facade|Fasad layihəsi|Façade project|Фасад
+other|Digər|Other|Другое
+width|En (mm)|Width (mm)|Ширина (мм)
+height|Hündürlük (mm)|Height (mm)|Высота (мм)
+invalid|Telefon nömrəsini və ya e-poçt ünvanını yoxlayın.|Enter a valid phone number or email address.|Проверьте телефон или адрес почты.
+dimensionError|Ölçünü müsbət tam ədədlə daxil edin.|Enter dimensions in positive whole millimetres.|Введите размер в целых положительных миллиметрах.
+previous|Geri|Back|Назад
+continue|Davam et|Continue|Далее
+review|Sorğunu yoxla|Review enquiry|Проверить запрос
+compose|E-poçt tətbiqini aç|Open email app|Открыть почту
+longMail|Sorğunu fayl kimi yükləyib e-poçta əlavə edin.|Download the full enquiry and attach it to your email.|Скачайте полный запрос и приложите его к письму.
+saved|Yükləmə başladıldı. Faylı e-poçta əlavə edin.|Download started. Attach the file to your email.|Загрузка началась. Приложите файл к письму.
+retry|Yükləmə alınmadı. Mətni köçürün və ya yenidən cəhd edin.|Download failed. Copy the summary or try again.|Ошибка загрузки. Скопируйте текст или повторите попытку.
 inquiry|Layihəm üçün qiymət təklifi almaq istərdim.|I would like to request a quote for my project.|Хочу запросить расчёт для моего проекта.
 required|Bu sahəni doldurun.|Please complete this field.|Заполните это поле.
 panel|Panel fasad sistemi|Panel façade system|Панельная фасадная система

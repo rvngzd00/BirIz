@@ -41,11 +41,13 @@ for (const lang of locales)
             ? t["c" + family] +
               " · " +
               t["z" + (item.slug === "gunes-qirici-sistemleri" ? 6 : family)]
-            : ["privacy", "terms", "faq", "insights"].includes(page)
-              ? t.pending
-              : page === "contact"
-                ? t.notice
-                : t.story,
+            : page === "faq"
+              ? t.aCompare
+              : ["privacy", "terms", "insights"].includes(page)
+                ? t.pending
+                : page === "contact"
+                  ? t.notice
+                  : t.story,
         ].join(" · ");
     const url = origin + path;
     const schema = {
@@ -69,7 +71,7 @@ ${visible && related.length > 1 ? related.map((l) => '<link rel="alternate" href
 <meta property="og:url" content="${url}"><meta property="og:type" content="website">
 <meta property="og:title" content="${esc(heading)} | BİRİZ">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${origin}/media/villa.webp">
+<meta property="og:image" content="${origin}/media/${item?.slug || "villa"}.webp">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify(schema).replaceAll("<", "\\u003c")}</script>`;
     const doc = template

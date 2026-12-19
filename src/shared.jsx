@@ -1,10 +1,16 @@
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, {
+  createContext,
+  useContext,
+  useState,
+  useEffect,
+  useRef,
+} from "react";
 import { locales, families, familyPath, productPath } from "./routes";
+import { Channels } from "./Channels";
 import catalog from "../generated/catalogue.json";
 import { dictionary } from "./copy";
 export const Site = createContext();
 export const useSite = () => useContext(Site);
-export const number = (n) => String(n + 1).padStart(2, "0");
 export function getPage(path) {
   const [, lang, section, slug, code] = path.split("/");
   const t = dictionary(lang);
@@ -55,9 +61,9 @@ export function getPage(path) {
   };
 }
 const icons = {
-  arrow: "M3 12h18m-7-7 7 7-7 7",
-  up: "M5 19 19 5M6 5h13v13",
-  down: "m6 9 6 6 6-6",
+  brief: "M5 4h11v4M5 4v16h14v-6M8 9h4M8 13h2M12 17l.5-3L20 6.5l2 2-7.5 7.5z",
+  pause: "M8 5v14M16 5v14",
+  play: "M7 4v16l12-8z",
   menu: "M2 7h20M2 16h20",
   close: "M5 5l14 14M19 5 5 19",
   plus: "M4 12h16M12 4v16",
@@ -65,9 +71,8 @@ const icons = {
   globe:
     "M2 12h20M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20",
   search: "M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5",
-  download: "M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5",
 };
-export function Icon({ name = "arrow", size = 21 }) {
+export function Icon({ name, size = 21 }) {
   return (
     <svg
       aria-hidden="true"
@@ -84,12 +89,36 @@ export function Icon({ name = "arrow", size = 21 }) {
     </svg>
   );
 }
-export function Link({ href, children, style = "", icon = "up" }) {
+export function Link({ href, children, style = "", icon }) {
   return (
     <a className={"button " + style} href={href}>
       {children}
-      <Icon name={icon} size={19} />
+      {icon && <Icon name={icon} size={20} />}
     </a>
+  );
+}
+const diagrams = [
+  "M3 4H29V28H3ZM15 4V28M17 7L26 10V25L17 26ZM20 16V18",
+  "M3 6L20 2L29 6V27L20 30L3 27ZM20 2V30M11 4V28M3 13L20 11L29 13M3 20L20 21L29 20",
+  "M2 5H30V27H2ZM13 5V27M19 5V27M16 13V19M2 30H30",
+  "M2 4H30V28H2ZM11 4V28M21 4V28M14 8H21V28H14ZM17 16V19",
+  "M2 17L10 6H21L30 17V22H2ZM2 17H30M10 6L18 17M21 6L14 17",
+  "M2 7H30M2 10H30M4 10V26H28V10M12 10V26M20 10V26",
+  "M3 6H29L25 10H3ZM3 14H29L25 18H3ZM3 22H29L25 26H3Z",
+];
+export function SystemMark({ index }) {
+  return (
+    <svg
+      aria-hidden="true"
+      width="32"
+      height="32"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.25"
+      viewBox="0 0 32 32"
+    >
+      <path d={diagrams[index]} />
+    </svg>
   );
 }
 export function Photo({ name, alt = "", priority = false, wide = false }) {
@@ -139,7 +168,7 @@ function Logo() {
     </a>
   );
 }
-function Languages() {
+function Languages({ full = false }) {
   const { path, lang } = useSite();
   const [query, set] = useState("");
   useEffect(() => {
@@ -161,7 +190,9 @@ function Languages() {
       aria-current={lang === l ? "page" : undefined}
       href={"/" + l + path.slice(3).replace("/lost", "") + query}
     >
-      {l.toUpperCase()}
+      {full
+        ? { az: "Azərbaycanca", en: "English", ru: "Русский" }[l]
+        : l.toUpperCase()}
     </a>
   ));
 }
@@ -176,12 +207,18 @@ export function Header() {
     }
     update();
     window.addEventListener("scroll", update);
-    document.addEventListener("click", close);
+    document.addEventListener("pointerdown", close);
     return () => {
       window.removeEventListener("scroll", update);
-      document.removeEventListener("click", close);
+      document.removeEventListener("pointerdown", close);
     };
   }, []);
+  const focusLanguage = useRef(false);
+  useEffect(() => {
+    if (open === "languages" && focusLanguage.current)
+      document.querySelector(".langs a")?.focus();
+    focusLanguage.current = false;
+  }, [open]);
   const toggle = (key) => () => set(open === key ? "" : key);
   const active = (k) => (page === k ? "page" : undefined);
   return (
@@ -197,7 +234,8 @@ export function Header() {
           }
         }}
         onBlur={(e) => {
-          if (!e.currentTarget.contains(e.relatedTarget)) set("");
+          if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget))
+            set("");
         }}
         className={page === "home" && !solid && !open ? "clear" : ""}
       >
@@ -226,7 +264,7 @@ export function Header() {
                 aria-expanded={open === "families"}
                 onClick={toggle("families")}
               >
-                <Icon name="down" size={15} />
+                <Icon name={open === "families" ? "minus" : "plus"} size={14} />
               </button>
               {(open === "families" || open === "menu") && (
                 <div className="mega">
@@ -261,21 +299,46 @@ export function Header() {
             <div className="language">
               <button
                 data-trigger="languages"
+                aria-controls={open === "languages" ? "languages" : undefined}
+                onKeyDown={(e) => {
+                  if (e.key === "ArrowDown") {
+                    e.preventDefault();
+                    if (open === "languages")
+                      document.querySelector(".langs a")?.focus();
+                    else {
+                      focusLanguage.current = true;
+                      set("languages");
+                    }
+                  }
+                }}
                 aria-label={t.lang + " " + lang.toUpperCase()}
                 aria-expanded={open === "languages"}
                 onClick={toggle("languages")}
               >
                 <Icon name="globe" size={18} />
                 {lang.toUpperCase()}
-                <Icon name="down" size={14} />
               </button>
               {open === "languages" && (
-                <div className="langs">
-                  <Languages />
+                <div
+                  className="langs"
+                  id="languages"
+                  onKeyDown={(e) => {
+                    if (["ArrowUp", "ArrowDown"].includes(e.key)) {
+                      e.preventDefault();
+                      const links = Array.from(e.currentTarget.children);
+                      links[
+                        (links.indexOf(e.target) +
+                          (e.key === "ArrowUp" ? 2 : 1)) %
+                          3
+                      ].focus();
+                    }
+                  }}
+                >
+                  <Languages full />
                 </div>
               )}
             </div>
-            <Link style="white" href={quotePath}>
+            <Link style="outline" href={quotePath}>
               {t.quote}
             </Link>
           </div>
@@ -291,16 +354,16 @@ export function Footer() {
       {page !== "contact" && (
         <div className="wrap band">
           <h2>{t.project}</h2>
-          <Link style="white" href={quotePath}>
+          <Link style="gold" icon="brief" href={quotePath}>
             {t.brief}
           </Link>
         </div>
       )}
       <div className="wrap foot">
-        <Logo />
+        <Channels />
         {[
           ["products", "applications", "technical"],
-          ["about", "contact"],
+          ["about", "contact", "faq", "insights"],
           ["privacy", "terms"],
         ].map((group) => (
           <div key={group[0]}>
@@ -316,9 +379,9 @@ export function Footer() {
         </div>
       </div>
       <div className="wrap end">
-        <small>© BİRİZ</small>
+        <small>© 2026 BİRİZ</small>
         <small>{t.draft}</small>
-        <a href="#top">{t.back} ↑</a>
+        <a href="#top">{t.back}</a>
       </div>
     </footer>
   );
